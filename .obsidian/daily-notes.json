@@ -1,0 +1,6 @@
+{
+  "format": "YYYY-MM-DD",
+  "folder": "daily",
+  "template": "templates/反思日记",
+  "autorun": false
+}

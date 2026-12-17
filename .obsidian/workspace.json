@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "6252138d6ea76234",
+    "type": "split",
+    "children": [
+      {
+        "id": "ef67e9da467ecfdf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "73359c67f380ce5c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "arXiv论文/2026-12-13/精读/Spatio-Temporal Forecasting of Retaining Wall Deformation- Mitigating Error Accumulation via Multi-Resolution ConvLSTM Stacking Ensemble-精读.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spatio-Temporal Forecasting of Retaining Wall Deformation- Mitigating Error Accumulation via Multi-Resolution ConvLSTM Stacking Ensemble-精读"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "872197358813cb96",
+    "type": "split",
+    "children": [
+      {
+        "id": "50c552425c97b07a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a791385da0591649",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "7851eafe02de149a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "fb1f4bc799035abc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 235.5
+  },
+  "right": {
+    "id": "2bc14e5b2e6cef6e",
+    "type": "split",
+    "children": [
+      {
+        "id": "09c6ecd7cd7970ff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64c4664b2dd802be",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "raw/反思日记/2026-11-23.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "4cffe72860306cd3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "raw/反思日记/2026-11-23.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "47dcd976cea2d6a7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "3dee1cf371182f2c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "9013d87af2482f36",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "raw/反思日记/2026-11-23.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "73359c67f380ce5c",
+  "lastOpenFiles": [
+    "arXiv论文/2026-12-13/当日推送.md",
+    "raw/博士毕业/研究问题.md",
+    "wiki/topics/博士课题-可见光监测与邻近营业线预警.md",
+    "raw/博士毕业/灵光乍现.md",
+    "arXiv论文/2026-12-13/精读/Spatio-Temporal Forecasting of Retaining Wall Deformation- Mitigating Error Accumulation via Multi-Resolution ConvLSTM Stacking Ensemble-精读.md",
+    "wiki/Codex记忆/Codex记忆总索引.md",
+    "wiki/Codex记忆/工作内容/_项目索引.md",
+    "wiki/Codex记忆/工作内容/2026-12-02-四角塔监测指标可行性与试算报告-01a23663.md",
+    "wiki/Codex记忆/工作内容/2026-12-02-旁支会话占位-49662cbe.md",
+    "Codex记忆/管理Codex/2026-12-16-Codex记忆库搭建-fab28fed.md",
+    "wiki/Codex记忆/管理Codex/_项目索引.md",
+    "wiki/Codex记忆/管理Codex/2026-12-17-配置每日12点同步Codex记忆提醒-01a28188.md",
+    "wiki/Codex记忆/管理Codex/2026-12-16-Codex记忆库搭建-fab28fed.md",
+    "wiki/Codex记忆/工作内容/2026-12-16-消息1未获回复-e983b89e.md",
+    "wiki/Codex记忆/工作内容/2026-12-14-旁支会话占位-78f77504.md",
+    "wiki/Codex记忆/工作内容/2026-12-14-旁支会话占位-0c0dbdbc.md",
+    "wiki/Codex记忆/工作内容/2026-12-13-旁支会话占位-09c783c5.md",
+    "wiki/Codex记忆/工作内容/2026-12-12-旁支会话占位-fe57a06c.md",
+    "wiki/Codex记忆/工作内容/2026-12-11-旁支会话占位-a888479b.md",
+    "wiki/Codex记忆/工作内容/2026-12-11-旁支会话占位-7af014d1.md",
+    "wiki/Codex记忆/工作内容/2026-12-09-旁支会话占位-a395cb19.md",
+    "wiki/Codex记忆/工作内容/2026-12-03-旁支会话占位-06f3e21f.md",
+    "wiki/Codex记忆/工作内容/2026-12-02—09-协同监测研究内容与申报材料修订-01a23604.md",
+    "wiki/Codex记忆/工作内容/2026-12-02-旁支会话占位-f23604b6.md",
+    "wiki/Codex记忆/工作内容/2026-12-02-旁支会话占位-8ef5f741.md",
+    "wiki/Codex记忆/工作内容/2026-12-01-场域形变监测专利布局建议-01a231f5.md",
+    "wiki/Codex记忆/管理Codex",
+    "wiki/Codex记忆/灵光乍现",
+    "wiki/Codex记忆/未归属项目",
+    "wiki/Codex记忆/工作内容",
+    "wiki/Codex记忆/github",
+    "wiki/Codex记忆/from-doctor2scholar",
+    "wiki/Codex记忆",
+    "Codex记忆/工作内容",
+    "Codex记忆/管理Codex",
+    "Codex记忆/灵光乍现",
+    "arXiv论文/2026-12-13/精读/附件/继续开挖与第三道支撑.png",
+    "arXiv论文/2026-12-13/精读/附件/继续开挖与第二道支撑.png",
+    "arXiv论文/2026-12-13/精读/附件/基坑剖面三阶段与位移曲线.png",
+    "arXiv论文/2026-12-13/精读/附件/基坑剖面三阶段.png",
+    "raw/个人反思/未命名.canvas"
+  ]
+}

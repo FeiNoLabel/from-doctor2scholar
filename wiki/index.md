@@ -1,0 +1,525 @@
+# 知识库索引
+
+把第一份论文、文章或笔记放进 `raw/`，然后让 Codex 按 [维护规则](../AGENTS.md) 收录。每个新页面会在这里添加链接和简介。
+
+## 来源
+
+- [Data Anomaly Detection for Structural Health Monitoring of Bridges using Shapelet Transform](<../arXiv论文/2026-12-16/粗读/结构异常检测/Data Anomaly Detection for Structural Health Monitoring of Bridges using Shapelet Transform-粗读.md>) · 结构异常检测。
+- [Smart Sensing for Safer Bridges: From Sensor Signals to AI-Driven Anomaly Detection](<../arXiv论文/2026-12-16/粗读/结构异常检测/Smart Sensing for Safer Bridges- From Sensor Signals to AI-Driven Anomaly Detection-粗读.md>) · 结构异常检测。
+- [Intelligent Distributed Optical Fiber Sensing in Transportation Infrastructures: Research Progress, Applications, and Challenges](<../arXiv论文/2026-12-16/粗读/轨道状态监测/Intelligent Distributed Optical Fiber Sensing in Transportation Infrastructures- Research Progress, Applications, and Challenges-粗读.md>) · 轨道状态监测。
+- [Damage Detection in Bridge Structures: An Edge Computing Approach](<../arXiv论文/2026-12-16/粗读/结构异常检测/Damage Detection in Bridge Structures- An Edge Computing Approach-粗读.md>) · 结构异常检测。
+- [A Hierarchical Deep Convolutional Neural Network and Gated Recurrent Unit Framework for Structural Damage Detection](<../arXiv论文/2026-12-16/粗读/结构异常检测/A Hierarchical Deep Convolutional Neural Network and Gated Recurrent Unit Framework for Structural Damage Detection-粗读.md>) · 结构异常检测。
+- [Transfer Learning for Input Estimation of Vehicle Systems](<../arXiv论文/2026-12-16/粗读/结构状态评价/Transfer Learning for Input Estimation of Vehicle Systems-粗读.md>) · 结构状态评价。
+- [CamFlow+: Hybrid Motion Bases for 2D Camera Motion Estimation with Stabilization Applications](<../arXiv论文/2026-12-16/粗读/相机振动补偿/CamFlow+- Hybrid Motion Bases for 2D Camera Motion Estimation with Stabilization Applications-粗读.md>) · 相机振动补偿。
+- [Robust Self-calibration of Focal Lengths from the Fundamental Matrix](<../arXiv论文/2026-12-16/粗读/相机变焦标定/Robust Self-calibration of Focal Lengths from the Fundamental Matrix-粗读.md>) · 相机变焦标定。
+- [Massive Online Crowdsourced Study of Subjective and Objective Picture Quality](<../arXiv论文/2026-12-16/粗读/图像质量评价/Massive Online Crowdsourced Study of Subjective and Objective Picture Quality-粗读.md>) · 图像质量评价。
+- [SuperGlue: Learning Feature Matching with Graph Neural Networks](<../arXiv论文/2026-12-16/粗读/远距离视觉鲁棒性/SuperGlue- Learning Feature Matching with Graph Neural Networks-粗读.md>) · 远距离视觉鲁棒性。
+- [RealLiFe: Real-Time Light Field Reconstruction via Hierarchical Sparse Gradient Descent](<../arXiv论文/2026-12-16/粗读/远距离视觉鲁棒性/RealLiFe- Real-Time Light Field Reconstruction via Hierarchical Sparse Gradient Descent-粗读.md>) · 远距离视觉鲁棒性。
+- [Atmospheric turbulence profiling with multi-aperture scintillation of a Shack-Hartmann sensor](<../arXiv论文/2026-12-16/粗读/大气湍流补偿/Atmospheric turbulence profiling with multi-aperture scintillation of a Shack-Hartmann sensor-粗读.md>) · 大气湍流补偿。
+- [The GNAT method for nonlinear model reduction: effective implementation and application to computational fluid dynamics and turbulent flows](<../arXiv论文/2026-12-16/粗读/结构动力学/The GNAT method for nonlinear model reduction- effective implementation and application to computational fluid dynamics and turbulent flows-粗读.md>) · 结构动力学。
+- [Sound field reconstruction using neural processes with dynamic kernels](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Sound field reconstruction using neural processes with dynamic kernels-粗读.md>) · 稀疏测点反演。
+- [PCP-GAN: Property-Constrained Pore-scale image reconstruction via conditional Generative Adversarial Networks](<../arXiv论文/2026-12-16/粗读/岩土参数反演/PCP-GAN- Property-Constrained Pore-scale image reconstruction via conditional Generative Adversarial Networks-粗读.md>) · 岩土参数反演。
+- [Boundary-Informed Sound Field Reconstruction](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Boundary-Informed Sound Field Reconstruction-粗读.md>) · 稀疏测点反演。
+- [Sound Field Reconstruction Using Physics-Informed Boundary Integral Networks](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Sound Field Reconstruction Using Physics-Informed Boundary Integral Networks-粗读.md>) · 稀疏测点反演。
+- [Differentiable physics for sound field reconstruction](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Differentiable physics for sound field reconstruction-粗读.md>) · 稀疏测点反演。
+- [Causal Spatio-Temporal Sound Field Reconstruction](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Causal Spatio-Temporal Sound Field Reconstruction-粗读.md>) · 稀疏测点反演。
+- [Deep Sound Field Reconstruction in Real Rooms: Introducing the ISOBEL Sound Field Dataset](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Deep Sound Field Reconstruction in Real Rooms- Introducing the ISOBEL Sound Field Dataset-粗读.md>) · 稀疏测点反演。
+- [A Machine Learning Surrogate Modeling Benchmark for Temperature Field Reconstruction of Heat-Source Systems](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/A Machine Learning Surrogate Modeling Benchmark for Temperature Field Reconstruction of Heat-Source Systems-粗读.md>) · 稀疏测点反演。
+- [Fire in SRRN: Next-Gen 3D Temperature Field Reconstruction Technology](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Fire in SRRN- Next-Gen 3D Temperature Field Reconstruction Technology-粗读.md>) · 稀疏测点反演。
+- [Neural Markov chain Monte Carlo: Bayesian inversion via normalizing flows and variational autoencoders](<../arXiv论文/2026-12-16/粗读/岩土参数反演/Neural Markov chain Monte Carlo- Bayesian inversion via normalizing flows and variational autoencoders-粗读.md>) · 岩土参数反演。
+- [Field Report on Ground Penetrating Radar for Localization at the Mars Desert Research Station](<../arXiv论文/2026-12-16/粗读/地下工程监测/Field Report on Ground Penetrating Radar for Localization at the Mars Desert Research Station-粗读.md>) · 地下工程监测。
+- [Optimal Sensor Placement in Power Transformers Using Physics-Informed Neural Networks](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Optimal Sensor Placement in Power Transformers Using Physics-Informed Neural Networks-粗读.md>) · 稀疏测点反演。
+- [Evolutionary Greedy Algorithm for Optimal Sensor Placement Problem in Urban Sewage Surveillance](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Evolutionary Greedy Algorithm for Optimal Sensor Placement Problem in Urban Sewage Surveillance-粗读.md>) · 稀疏测点反演。
+- [Optimal Sensor Placement for Target Localization and Tracking in 2D and 3D](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Optimal Sensor Placement for Target Localization and Tracking in 2D and 3D-粗读.md>) · 稀疏测点反演。
+- [Gappy spectral proper orthogonal decomposition](<../arXiv论文/2026-12-16/粗读/稀疏测点反演/Gappy spectral proper orthogonal decomposition-粗读.md>) · 稀疏测点反演。
+- [Data-driven Balanced Truncation for Predictive Model Order Reduction of Aeroacoustic Response](<../arXiv论文/2026-12-16/粗读/结构动力学/Data-driven Balanced Truncation for Predictive Model Order Reduction of Aeroacoustic Response-粗读.md>) · 结构动力学。
+- [A hierarchical semantic segmentation framework for computer vision-based bridge damage detection](<../arXiv论文/2026-12-16/粗读/桥梁病害检测/A hierarchical semantic segmentation framework for computer vision-based bridge damage detection-粗读.md>) · 桥梁病害检测。
+- [Field Validation of a Multi-Resolution ConvLSTM Framework for Retaining Wall Deformation Prediction](<../arXiv论文/2026-12-13/粗读/施工沉降预测/Field Validation of a Multi-Resolution ConvLSTM Framework for Retaining Wall Deformation Prediction-粗读.md>) · 施工沉降预测。
+- [Deformation measurement of a soil mixing retaining wall using terrestrial laser scanning](<../arXiv论文/2026-12-13/粗读/地下工程变形监测/Deformation measurement of a soil mixing retaining wall using terrestrial laser scanning-粗读.md>) · 地下工程变形监测。
+- [Analysis of the railway heave induced by soil swelling at a site in southern France](<../arXiv论文/2026-12-13/粗读/轨道状态监测/Analysis of the railway heave induced by soil swelling at a site in southern France-粗读.md>) · 轨道状态监测。
+- [Spatio-Temporal Forecasting of Retaining Wall Deformation: Mitigating Error Accumulation via Multi-Resolution ConvLSTM Stacking Ensemble](<../arXiv论文/2026-12-13/粗读/施工沉降预测/Spatio-Temporal Forecasting of Retaining Wall Deformation- Mitigating Error Accumulation via Multi-Resolution ConvLSTM Stacking Ensemble-粗读.md>) · 施工沉降预测。
+- [Atmospheric Turbulence-Resilient Long-Range Fourier Ptychography](<../arXiv论文/2026-12-13/粗读/大气湍流补偿/Atmospheric Turbulence-Resilient Long-Range Fourier Ptychography-粗读.md>) · 大气湍流补偿。
+- [How Ground Deformation Influences Earthquake Occurrence During the Ongoing Unrest at Campi Flegrei (2005-Present)](<../arXiv论文/2026-12-13/粗读/地下工程变形监测/How Ground Deformation Influences Earthquake Occurrence During the Ongoing Unrest at Campi Flegrei (2005-Present)-粗读.md>) · 地下工程变形监测。
+- [Self-supervised Contrastive Learning for Volcanic Unrest Detection](<../arXiv论文/2026-12-13/粗读/结构异常检测/Self-supervised Contrastive Learning for Volcanic Unrest Detection-粗读.md>) · 结构异常检测。
+- [Principal Surface Fault Rupture Hazard: Moving Beyond Aggregate Displacement Metrics](<../arXiv论文/2026-12-13/粗读/地下工程变形监测/Principal Surface Fault Rupture Hazard- Moving Beyond Aggregate Displacement Metrics-粗读.md>) · 地下工程变形监测。
+- [Single-test evaluation of directional elastic properties of anisotropic structured materials](<../arXiv论文/2026-12-13/粗读/结构状态评价/Single-test evaluation of directional elastic properties of anisotropic structured materials-粗读.md>) · 结构状态评价。
+- [Neural-inspired sensors enable sparse, efficient classification of spatiotemporal data](<../arXiv论文/2026-12-13/粗读/稀疏测点反演/Neural-inspired sensors enable sparse, efficient classification of spatiotemporal data-粗读.md>) · 稀疏测点反演。
+- [Hyper-Reduced Autoencoders for Efficient and Accurate Nonlinear Model Reductions](<../arXiv论文/2026-12-13/粗读/稀疏测点反演/Hyper-Reduced Autoencoders for Efficient and Accurate Nonlinear Model Reductions-粗读.md>) · 稀疏测点反演。
+- [A Simple Boundary Condition Regularization Strategy for Image Velocimetry Based Pressure Field Reconstruction](<../arXiv论文/2026-12-13/粗读/结构状态评价/A Simple Boundary Condition Regularization Strategy for Image Velocimetry Based Pressure Field Reconstruction-粗读.md>) · 结构状态评价。
+- [Bandlimited Field Reconstruction for Wireless Sensor Networks](<../arXiv论文/2026-12-13/粗读/稀疏测点反演/Bandlimited Field Reconstruction for Wireless Sensor Networks-粗读.md>) · 稀疏测点反演。
+- [OmniGS: Fast Radiance Field Reconstruction using Omnidirectional Gaussian Splatting](<../arXiv论文/2026-12-13/粗读/远距离视觉鲁棒性/OmniGS- Fast Radiance Field Reconstruction using Omnidirectional Gaussian Splatting-粗读.md>) · 远距离视觉鲁棒性。
+- [MVSNeRF: Fast Generalizable Radiance Field Reconstruction from Multi-View Stereo](<../arXiv论文/2026-12-13/粗读/远距离视觉鲁棒性/MVSNeRF- Fast Generalizable Radiance Field Reconstruction from Multi-View Stereo-粗读.md>) · 远距离视觉鲁棒性。
+- [Light Field Reconstruction Using Shearlet Transform](<../arXiv论文/2026-12-13/粗读/图像质量评价/Light Field Reconstruction Using Shearlet Transform-粗读.md>) · 图像质量评价。
+- [Efficient Light Field Reconstruction via Spatio-Angular Dense Network](<../arXiv论文/2026-12-13/粗读/图像质量评价/Efficient Light Field Reconstruction via Spatio-Angular Dense Network-粗读.md>) · 图像质量评价。
+- [Source Camera Verification from Strongly Stabilized Videos](<../arXiv论文/2026-12-13/粗读/相机振动补偿/Source Camera Verification from Strongly Stabilized Videos-粗读.md>) · 相机振动补偿。
+- [Correlated imaging through atmospheric turbulence](<../arXiv论文/2026-12-13/粗读/大气湍流补偿/Correlated imaging through atmospheric turbulence-粗读.md>) · 大气湍流补偿。
+- [Improved detection of atmospheric turbulence with SLODAR](<../arXiv论文/2026-12-13/粗读/大气湍流补偿/Improved detection of atmospheric turbulence with SLODAR-粗读.md>) · 大气湍流补偿。
+- [Single-star optical turbulence profiling techniques for the SHIMM and other Shack-Hartmann instruments](<../arXiv论文/2026-12-13/粗读/大气湍流补偿/Single-star optical turbulence profiling techniques for the SHIMM and other Shack-Hartmann instruments-粗读.md>) · 大气湍流补偿。
+- [A Zero-Shot Physics-Informed Dictionary Learning Approach for Sound Field Reconstruction](<../arXiv论文/2026-12-13/粗读/稀疏测点反演/A Zero-Shot Physics-Informed Dictionary Learning Approach for Sound Field Reconstruction-粗读.md>) · 稀疏测点反演。
+- [LightGlue: Local Feature Matching at Light Speed](<../arXiv论文/2026-12-13/粗读/远距离视觉鲁棒性/LightGlue- Local Feature Matching at Light Speed-粗读.md>) · 远距离视觉鲁棒性。
+- [Self-Calibration of Cameras with Euclidean Image Plane in Case of Two Views and Known Relative Rotation Angle](<../arXiv论文/2026-12-13/粗读/相机变焦标定/Self-Calibration of Cameras with Euclidean Image Plane in Case of Two Views and Known Relative Rotation Angle-粗读.md>) · 相机变焦标定。
+- [Grounding Image Matching in 3D with MASt3R](<../arXiv论文/2026-12-13/粗读/相机变焦标定/Grounding Image Matching in 3D with MASt3R-粗读.md>) · 相机变焦标定。
+- [Camera distortion self-calibration using the plumb-line constraint and minimal Hough entropy](<../arXiv论文/2026-12-13/粗读/相机变焦标定/Camera distortion self-calibration using the plumb-line constraint and minimal Hough entropy-粗读.md>) · 相机变焦标定。
+- [LoFTR: Detector-Free Local Feature Matching with Transformers](<../arXiv论文/2026-12-13/粗读/远距离视觉鲁棒性/LoFTR- Detector-Free Local Feature Matching with Transformers-粗读.md>) · 远距离视觉鲁棒性。
+- [DUSt3R: Geometric 3D Vision Made Easy](<../arXiv论文/2026-12-13/粗读/远距离视觉鲁棒性/DUSt3R- Geometric 3D Vision Made Easy-粗读.md>) · 远距离视觉鲁棒性。
+- [VGGT: Visual Geometry Grounded Transformer](<../arXiv论文/2026-12-13/粗读/远距离视觉鲁棒性/VGGT- Visual Geometry Grounded Transformer-粗读.md>) · 远距离视觉鲁棒性。
+- [Exploring CLIP for Assessing the Look and Feel of Images](<../arXiv论文/2026-12-13/粗读/图像质量评价/Exploring CLIP for Assessing the Look and Feel of Images-粗读.md>) · 图像质量评价。
+- [Robust Gyroscope-Aided Camera Self-Calibration](<../arXiv论文/2026-12-15/粗读/相机变焦标定/Robust Gyroscope-Aided Camera Self-Calibration-粗读.md>) · 相机变焦标定。
+- [Real Time Turbulent Video Perfecting by Image Stabilization and Super-Resolution](<../arXiv论文/2026-12-15/粗读/大气湍流补偿/Real Time Turbulent Video Perfecting by Image Stabilization and Super-Resolution-粗读.md>) · 大气湍流补偿。
+- [Enhancing Feature Tracking With Gyro Regularization](<../arXiv论文/2026-12-15/粗读/相机振动补偿/Enhancing Feature Tracking With Gyro Regularization-粗读.md>) · 相机振动补偿。
+- [Gyroscope-aided Relative Pose Estimation for Rolling Shutter Cameras](<../arXiv论文/2026-12-15/粗读/相机振动补偿/Gyroscope-aided Relative Pose Estimation for Rolling Shutter Cameras-粗读.md>) · 相机振动补偿。
+- [Inertial-aided Rolling Shutter Relative Pose Estimation](<../arXiv论文/2026-12-15/粗读/相机振动补偿/Inertial-aided Rolling Shutter Relative Pose Estimation-粗读.md>) · 相机振动补偿。
+- [Blind Augmentation: Calibration-free Camera Distortion Model Estimation for Real-time Mixed-reality Consistency](<../arXiv论文/2026-12-15/粗读/图像质量评价/Blind Augmentation- Calibration-free Camera Distortion Model Estimation for Real-time Mixed-reality Consistency-粗读.md>) · 图像质量评价。
+- [Fast and Robust Linear Motion Deblurring](<../arXiv论文/2026-12-15/粗读/图像质量评价/Fast and Robust Linear Motion Deblurring-粗读.md>) · 图像质量评价。
+- [An Integrated Experimental-Numerical Study of the Performance of Lime-Based Mortars in Masonry Piers Under Eccentric Loading](<../arXiv论文/2026-12-15/粗读/视觉位移测量/An Integrated Experimental-Numerical Study of the Performance of Lime-Based Mortars in Masonry Piers Under Eccentric Loading-粗读.md>) · 视觉位移测量。
+- [A Comparative Study of Techniques of Distant Reconstruction of Displacement Fields by using DISTRESS Simulator](<../arXiv论文/2026-12-15/粗读/视觉位移测量/A Comparative Study of Techniques of Distant Reconstruction of Displacement Fields by using DISTRESS Simulator-粗读.md>) · 视觉位移测量。
+- [Calibration of Elastoplastic Constitutive Model Parameters from Full-field Data with Automatic Differentiation-based Sensitivities](<../arXiv论文/2026-12-15/粗读/结构状态评价/Calibration of Elastoplastic Constitutive Model Parameters from Full-field Data with Automatic Differentiation-based Sensitivities-粗读.md>) · 结构状态评价。
+- [Towards Automatic Digital Documentation and Progress Reporting of Mechanical Construction Pipes using Smartphones](<../arXiv论文/2026-12-15/粗读/相机变焦标定/Towards Automatic Digital Documentation and Progress Reporting of Mechanical Construction Pipes using Smartphones-粗读.md>) · 相机变焦标定。
+- [Nonrigid Optical Flow Ground Truth for Real-World Scenes with Time-Varying Shading Effects](<../arXiv论文/2026-12-15/粗读/远距离视觉鲁棒性/Nonrigid Optical Flow Ground Truth for Real-World Scenes with Time-Varying Shading Effects-粗读.md>) · 远距离视觉鲁棒性。
+- [Hephaestus: A large scale multitask dataset towards InSAR understanding](<../arXiv论文/2026-12-15/粗读/地下工程变形监测/Hephaestus- A large scale multitask dataset towards InSAR understanding-粗读.md>) · 地下工程变形监测。
+- [Thalia: A Global, Multi-Modal Dataset for Volcanic Activity Monitoring](<../arXiv论文/2026-12-15/粗读/地下工程变形监测/Thalia- A Global, Multi-Modal Dataset for Volcanic Activity Monitoring-粗读.md>) · 地下工程变形监测。
+- [Using Deep Learning to Improve Ensemble Smoother: Applications to Subsurface Characterization](<../arXiv论文/2026-12-15/粗读/岩土参数反演/Using Deep Learning to Improve Ensemble Smoother- Applications to Subsurface Characterization-粗读.md>) · 岩土参数反演。
+- [Joint Inversion of DC Resistivity and MT Data using Multi-Objective Grey Wolf Optimization](<../arXiv论文/2026-12-15/粗读/岩土参数反演/Joint Inversion of DC Resistivity and MT Data using Multi-Objective Grey Wolf Optimization-粗读.md>) · 岩土参数反演。
+- [Data-Driven Assessment of Concrete Slab Integrity via Impact-Echo Signals and Neural Networks](<../arXiv论文/2026-12-15/粗读/结构状态评价/Data-Driven Assessment of Concrete Slab Integrity via Impact-Echo Signals and Neural Networks-粗读.md>) · 结构状态评价。
+- [Active Digital Twins via Active Inference](<../arXiv论文/2026-12-15/粗读/结构状态评价/Active Digital Twins via Active Inference-粗读.md>) · 结构状态评价。
+- [Leveraging Time-Series Foundation Model for Subsurface Well Logs Prediction and Anomaly Detection](<../arXiv论文/2026-12-15/粗读/结构异常检测/Leveraging Time-Series Foundation Model for Subsurface Well Logs Prediction and Anomaly Detection-粗读.md>) · 结构异常检测。
+- [Robust Well-Log Reconstruction Across Point Gaps and Whole Wells via Boundary-Gated Soft-Thresholding Kalman Fusion](<../arXiv论文/2026-12-15/粗读/稀疏测点反演/Robust Well-Log Reconstruction Across Point Gaps and Whole Wells via Boundary-Gated Soft-Thresholding Kalman Fusion-粗读.md>) · 稀疏测点反演。
+- [Artificial Hair Sensor Placement Optimization on Airfoils for Angle of Attack Prediction](<../arXiv论文/2026-12-15/粗读/稀疏测点反演/Artificial Hair Sensor Placement Optimization on Airfoils for Angle of Attack Prediction-粗读.md>) · 稀疏测点反演。
+- [Optimal Sensor Placement in Body Surface Networks using Gaussian Processes](<../arXiv论文/2026-12-15/粗读/稀疏测点反演/Optimal Sensor Placement in Body Surface Networks using Gaussian Processes-粗读.md>) · 稀疏测点反演。
+- [Latent attention on masked patches for flow reconstruction](<../arXiv论文/2026-12-15/粗读/稀疏测点反演/Latent attention on masked patches for flow reconstruction-粗读.md>) · 稀疏测点反演。
+- [Uncertainty Guided Ensemble Self-Training for Semi-Supervised Global Field Reconstruction](<../arXiv论文/2026-12-15/粗读/稀疏测点反演/Uncertainty Guided Ensemble Self-Training for Semi-Supervised Global Field Reconstruction-粗读.md>) · 稀疏测点反演。
+- [Sensor Selection and Random Field Reconstruction for Robust and Cost-effective Heterogeneous Weather Sensor Networks for the Developing World](<../arXiv论文/2026-12-15/粗读/稀疏测点反演/Sensor Selection and Random Field Reconstruction for Robust and Cost-effective Heterogeneous Weather Sensor Networks for the Developing World-粗读.md>) · 稀疏测点反演。
+- [Preserving Lagrangian structure in nonlinear model reduction with application to structural dynamics](<../arXiv论文/2026-12-15/粗读/结构动力学/Preserving Lagrangian structure in nonlinear model reduction with application to structural dynamics-粗读.md>) · 结构动力学。
+- [FLARE: A Data-Efficient Surrogate for Predicting Displacement Fields in Directed Energy Deposition](<../arXiv论文/2026-12-15/粗读/稀疏测点反演/FLARE- A Data-Efficient Surrogate for Predicting Displacement Fields in Directed Energy Deposition-粗读.md>) · 稀疏测点反演。
+- [Discovery of Hyperelastic Constitutive Laws from Experimental Data with EUCLID](<../arXiv论文/2026-12-15/粗读/结构状态评价/Discovery of Hyperelastic Constitutive Laws from Experimental Data with EUCLID-粗读.md>) · 结构状态评价。
+- [NN-EUCLID: deep-learning hyperelasticity without stress data](<../arXiv论文/2026-12-15/粗读/结构状态评价/NN-EUCLID- deep-learning hyperelasticity without stress data-粗读.md>) · 结构状态评价。
+- [A DeepONet multi-fidelity approach for residual learning in reduced order modeling](<../arXiv论文/2026-12-15/粗读/结构状态评价/A DeepONet multi-fidelity approach for residual learning in reduced order modeling-粗读.md>) · 结构状态评价。
+- [Non-target Structural Displacement Measurement Using Reference Frame Based Deepflow](<../arXiv论文/2026-12-14/粗读/视觉位移测量/Non-target Structural Displacement Measurement Using Reference Frame Based Deepflow-粗读.md>) · 视觉位移测量。
+- [Extracting full-field subpixel structural displacements from videos via deep learning](<../arXiv论文/2026-12-14/粗读/视觉位移测量/Extracting full-field subpixel structural displacements from videos via deep learning-粗读.md>) · 视觉位移测量。
+- [Continuous Localization and Mapping of a Pan Tilt Zoom Camera for Wide Area Tracking](<../arXiv论文/2026-12-14/粗读/相机变焦标定/Continuous Localization and Mapping of a Pan Tilt Zoom Camera for Wide Area Tracking-粗读.md>) · 相机变焦标定。
+- [Optical Flow Estimation from a Single Motion-blurred Image](<../arXiv论文/2026-12-14/粗读/图像质量评价/Optical Flow Estimation from a Single Motion-blurred Image-粗读.md>) · 图像质量评价。
+- [DeepOIS: Gyroscope-Guided Deep Optical Image Stabilizer Compensation](<../arXiv论文/2026-12-14/粗读/相机振动补偿/DeepOIS- Gyroscope-Guided Deep Optical Image Stabilizer Compensation-粗读.md>) · 相机振动补偿。
+- [PDE-constrained optimization for virtual sensing in structural dynamics: Full-field displacement and force recovery from sparse sensors](<../arXiv论文/2026-12-14/粗读/稀疏测点反演/PDE-constrained optimization for virtual sensing in structural dynamics- Full-field displacement and force recovery from sparse sensors-粗读.md>) · 稀疏测点反演。
+- [Convolution finite element based digital image correlation for displacement and strain measurements](<../arXiv论文/2026-12-14/粗读/视觉位移测量/Convolution finite element based digital image correlation for displacement and strain measurements-粗读.md>) · 视觉位移测量。
+- [Robust Pixel-wise Digital Image Correlation under Large Motions and Illumination Variations via a Global-to-Local Hybrid Neural Field](<../arXiv论文/2026-12-14/粗读/视觉监测鲁棒性/Robust Pixel-wise Digital Image Correlation under Large Motions and Illumination Variations via a Global-to-Local Hybrid Neural Field-粗读.md>) · 视觉监测鲁棒性。
+- [Removal of Multivariate Environmental Influences in Structural Health Monitoring through Conditional Covariances and Supervised Learning](<../arXiv论文/2026-12-14/粗读/结构异常检测/Removal of Multivariate Environmental Influences in Structural Health Monitoring through Conditional Covariances and Supervised Learning-粗读.md>) · 结构异常检测。
+- [Online structural health monitoring by model order reduction and deep learning algorithms](<../arXiv论文/2026-12-14/粗读/结构异常检测/Online structural health monitoring by model order reduction and deep learning algorithms-粗读.md>) · 结构异常检测。
+- [System Effects in Identifying Risk-Optimal Data Requirements for Digital Twins of Structures](<../arXiv论文/2026-12-14/粗读/结构安全评价/System Effects in Identifying Risk-Optimal Data Requirements for Digital Twins of Structures-粗读.md>) · 结构安全评价。
+- [A digital twin framework for civil engineering structures](<../arXiv论文/2026-12-14/粗读/结构安全评价/A digital twin framework for civil engineering structures-粗读.md>) · 结构安全评价。
+- [A Quantile-Based Approach to Modelling Recovery Time in Structural Health Monitoring](<../arXiv论文/2026-12-14/粗读/轨道状态监测/A Quantile-Based Approach to Modelling Recovery Time in Structural Health Monitoring-粗读.md>) · 轨道状态监测。
+- [Adaptive digital twins for predictive decision-making: Online Bayesian learning of transition dynamics](<../arXiv论文/2026-12-14/粗读/寿命预测/Adaptive digital twins for predictive decision-making- Online Bayesian learning of transition dynamics-粗读.md>) · 寿命预测。
+- [PIS: A Generalized Physical Inversion Solver for Arbitrary Sparse Observations via Set Conditioned Flow Matching](<../arXiv论文/2026-12-14/粗读/稀疏测点反演/PIS- A Generalized Physical Inversion Solver for Arbitrary Sparse Observations via Set Conditioned Flow Matching-粗读.md>) · 稀疏测点反演。
+- [Gappy AE: A Nonlinear Approach for Gappy Data Reconstruction using Auto-Encoder](<../arXiv论文/2026-12-14/粗读/稀疏测点反演/Gappy AE- A Nonlinear Approach for Gappy Data Reconstruction using Auto-Encoder-粗读.md>) · 稀疏测点反演。
+- [Unsupervised Constitutive Model Discovery from Sparse and Noisy Data](<../arXiv论文/2026-12-14/粗读/结构安全评价/Unsupervised Constitutive Model Discovery from Sparse and Noisy Data-粗读.md>) · 结构安全评价。
+- [Physics-Informed Neural Networks for Nonhomogeneous Material Identification in Elasticity Imaging](<../arXiv论文/2026-12-14/粗读/结构安全评价/Physics-Informed Neural Networks for Nonhomogeneous Material Identification in Elasticity Imaging-粗读.md>) · 结构安全评价。
+- [Physics-Informed Neural Network-Based Discovery of Hyperelastic Constitutive Models from Extremely Scarce Data](<../arXiv论文/2026-12-14/粗读/结构安全评价/Physics-Informed Neural Network-Based Discovery of Hyperelastic Constitutive Models from Extremely Scarce Data-粗读.md>) · 结构安全评价。
+- [Hyperelastic constitutive model discovery with differentiable finite elements and structure-preserving neural networks](<../arXiv论文/2026-12-14/粗读/结构安全评价/Hyperelastic constitutive model discovery with differentiable finite elements and structure-preserving neural networks-粗读.md>) · 结构安全评价。
+- [Automated identification of linear viscoelastic constitutive laws with EUCLID](<../arXiv论文/2026-12-14/粗读/寿命预测/Automated identification of linear viscoelastic constitutive laws with EUCLID-粗读.md>) · 寿命预测。
+- [Bayesian-EUCLID: discovering hyperelastic material laws with uncertainties](<../arXiv论文/2026-12-14/粗读/结构安全评价/Bayesian-EUCLID- discovering hyperelastic material laws with uncertainties-粗读.md>) · 结构安全评价。
+- [JAX-FEM-ANISO: Differentiable GPU-Accelerated Finite Element Framework for Inverse Identification of Finite-Strain Anisotropic Plasticity](<../arXiv论文/2026-12-14/粗读/结构安全评价/JAX-FEM-ANISO- Differentiable GPU-Accelerated Finite Element Framework for Inverse Identification of Finite-Strain Anisotropic Plasticity-粗读.md>) · 结构安全评价。
+- [Learning the physics-consistent material behavior from experimentally measurable data via PDE-constrained optimization](<../arXiv论文/2026-12-14/粗读/结构安全评价/Learning the physics-consistent material behavior from experimentally measurable data via PDE-constrained optimization-粗读.md>) · 结构安全评价。
+- [Automatically Differentiable Model Updating (ADiMU): conventional, hybrid, and neural network material model discovery including history-dependency](<../arXiv论文/2026-12-14/粗读/结构安全评价/Automatically Differentiable Model Updating (ADiMU)- conventional, hybrid, and neural network material model discovery including history-dependency-粗读.md>) · 结构安全评价。
+- [Accelerated 3D Electrical Resistivity Tomography with a Scalable Jacobian-free Approach](<../arXiv论文/2026-12-14/粗读/地下工程监测/Accelerated 3D Electrical Resistivity Tomography with a Scalable Jacobian-free Approach-粗读.md>) · 地下工程监测。
+- [Advancing resistivity-chargeability modeling for complex subsurface characterization using machine learning and deep learning](<../arXiv论文/2026-12-14/粗读/地下工程监测/Advancing resistivity-chargeability modeling for complex subsurface characterization using machine learning and deep learning-粗读.md>) · 地下工程监测。
+- [Subsurface Characterization using Ensemble-based Approaches with Deep Generative Models](<../arXiv论文/2026-12-14/粗读/地下工程监测/Subsurface Characterization using Ensemble-based Approaches with Deep Generative Models-粗读.md>) · 地下工程监测。
+- [Frequency-Aware Guidance for Blind Image Restoration via Diffusion Models](<../arXiv论文/2026-12-14/粗读/大气湍流补偿/Frequency-Aware Guidance for Blind Image Restoration via Diffusion Models-粗读.md>) · 大气湍流补偿。
+- [Exploiting Phase Light Modulators for Low-SWaP Real-time Wavefront Correction at High-Resolution](<../arXiv论文/2026-12-14/粗读/大气湍流补偿/Exploiting Phase Light Modulators for Low-SWaP Real-time Wavefront Correction at High-Resolution-粗读.md>) · 大气湍流补偿。
+- [桥梁数字孪生中的模型形式不确定性](<../arXiv论文/2026-12-12/粗读/结构状态评价/Embedding Model-form Uncertainty in Probabilistic Calibration of Digital Twins for Bridges-粗读.md>) · 结构状态评价。
+- [贝叶斯神经网络实时结构监测](<../arXiv论文/2026-12-12/粗读/结构异常检测/Real-Time Structural Health Monitoring with Bayesian Neural Networks- Distinguishing Aleatoric and Epistemic Uncertainty for Digital Twin Frameworks-粗读.md>) · 结构异常检测。
+- [桥梁失效风险的贝叶斯序贯预警](<../arXiv论文/2026-12-12/粗读/基础设施变形预警/Bayesian sequential decision-making for adaptive early warning of bridge failure risk-粗读.md>) · 基础设施变形预警。
+- [结构损伤定位的优化方法](<../arXiv论文/2026-12-12/粗读/结构状态评价/On an optimization framework for damage localization in structures-粗读.md>) · 结构状态评价。
+- [稀疏监督下的时空场不确定性校准](<../arXiv论文/2026-12-12/粗读/稀疏测点反演/Uncertainty-Calibrated Spatiotemporal Field Diffusion with Sparse Supervision-粗读.md>) · 稀疏测点反演。
+- [基于模型的多传感器近壁湍流重构](<../arXiv论文/2026-12-12/粗读/稀疏测点反演/Model-based multi-sensor fusion for reconstructing wall-bounded turbulence-粗读.md>) · 稀疏测点反演。
+- [神经算子加速贝叶斯逆设计](<../arXiv论文/2026-12-12/粗读/岩土参数反演/Accelerating Bayesian inverse design in computational fluid dynamics using neural operators-粗读.md>) · 岩土参数反演。
+- [电磁暴露场的深度重构](<../arXiv论文/2026-12-12/粗读/稀疏测点反演/Field Reconstruction for High-Frequency Electromagnetic Exposure Assessment Based on Deep Learning-粗读.md>) · 稀疏测点反演。
+- [滚动快门相机自标定](<../arXiv论文/2026-12-12/粗读/相机变焦标定/Rolling Shutter Camera Self-Calibration-粗读.md>) · 相机变焦标定。
+- [滚动快门相机几何模型](<../arXiv论文/2026-12-12/粗读/相机振动补偿/Geometric Models of Rolling-Shutter Cameras-粗读.md>) · 相机振动补偿。
+- [大型场景体积采集的细节增强高斯泼溅](<../arXiv论文/2026-12-12/粗读/远距离视觉鲁棒性/Detail Enhanced Gaussian Splatting for Large-Scale Volumetric Capture-粗读.md>) · 远距离视觉鲁棒性。
+- [基于视觉的车辆速度估计综述](<../arXiv论文/2026-12-12/粗读/视觉位移测量/Vision-based Vehicle Speed Estimation- A Survey-粗读.md>) · 视觉位移测量。
+- [Z24 实桥监测与生成式数字孪生](<../arXiv论文/2026-12-12/粗读/结构异常检测/A generative adversarial network optimization method for damage detection and digital twinning by deep AI fault learning- Z24 Bridge structural health monitoring benchmark validation-粗读.md>) · 结构异常检测。
+- [时空对抗学习视频去模糊](<../arXiv论文/2026-12-12/粗读/图像质量评价/Adversarial Spatio-Temporal Learning for Video Deblurring-粗读.md>) · 图像质量评价。
+- [不变运动估计与像素体的视频去模糊](<../arXiv论文/2026-12-12/粗读/图像质量评价/Recurrent Video Deblurring with Blur-Invariant Motion Estimation and Pixel Volumes-粗读.md>) · 图像质量评价。
+- [从运动模糊图像生成前后帧](<../arXiv论文/2026-12-12/粗读/图像质量评价/Generating the Past, Present and Future from a Motion-Blurred Image-粗读.md>) · 图像质量评价。
+- [视频加速度放大](<../arXiv论文/2026-12-12/粗读/视觉位移测量/Video Acceleration Magnification-粗读.md>) · 视觉位移测量。
+- [盲运动去模糊](<../arXiv论文/2026-12-12/粗读/图像质量评价/Learning Blind Motion Deblurring-粗读.md>) · 图像质量评价。
+- [借助深度的去模糊与相机运动估计](<../arXiv论文/2026-12-12/粗读/相机振动补偿/Single Image Deblurring and Camera Motion Estimation with Depth Map-粗读.md>) · 相机振动补偿。
+- [面向视频跟踪的质量评价](<../arXiv论文/2026-12-12/粗读/图像质量评价/Deep Convolutional Neural Network Applied to Quality Assessment for Video Tracking-粗读.md>) · 图像质量评价。
+- [无参考图像质量的深度学习方法](<../arXiv论文/2026-12-12/粗读/图像质量评价/On the Use of Deep Learning for Blind Image Quality Assessment-粗读.md>) · 图像质量评价。
+- [事件辅助去模糊与插帧](<../arXiv论文/2026-12-12/粗读/相机振动补偿/Unifying Motion Deblurring and Frame Interpolation with Events-粗读.md>) · 相机振动补偿。
+- [物理天气先验的统一图像恢复](<../arXiv论文/2026-12-12/粗读/远距离视觉鲁棒性/Unifying Physically-Informed Weather Priors in A Single Model for Image Restoration Across Multiple Adverse Weather Conditions-粗读.md>) · 远距离视觉鲁棒性。
+- [湍流成像噪声极限](<../arXiv论文/2026-12-12/粗读/大气湍流补偿/Beyond the current noise limit in imaging through turbulent medium-粗读.md>) · 大气湍流补偿。
+- [湍流下的量子鬼成像](<../arXiv论文/2026-12-12/粗读/大气湍流补偿/Quantum Ghost Imaging through Turbulence-粗读.md>) · 大气湍流补偿。
+- [反射式鬼成像穿透湍流](<../arXiv论文/2026-12-12/粗读/大气湍流补偿/Reflective Ghost Imaging through Turbulence-粗读.md>) · 大气湍流补偿。
+- [湍流中的日冕仪成像与相位多样性](<../arXiv论文/2026-12-12/粗读/大气湍流补偿/An analytic expression for coronagraphic imaging through turbulence. Application to on-sky coronagraphic phase diversity-粗读.md>) · 大气湍流补偿。
+- [ADMM 优化源定位的测点配置](<../arXiv论文/2026-12-12/粗读/稀疏测点反演/Optimal Sensor Placement for Source Localization- A Unified ADMM Approach-粗读.md>) · 稀疏测点反演。
+- [约束子空间的连续监测与选点](<../arXiv论文/2026-12-12/粗读/稀疏测点反演/Subspace-Constrained Continuous Methane Leak Monitoring and Optimal Sensor Placement-粗读.md>) · 稀疏测点反演。
+- [稀疏传感与多智能体热对流控制](<../arXiv论文/2026-12-12/粗读/稀疏测点反演/Sparse Sensor Placement in Multi-Agent Reinforcement Learning Control of Rayleigh-Bénard Convection-粗读.md>) · 稀疏测点反演。
+
+- [地下矿山激光扫描综述](<../arXiv论文/2026-12-11/粗读/地下工程变形监测/A review of laser scanning for geological and geotechnical applications in underground mining-粗读.md>) · 地下工程变形监测。
+- [上海外环隧道沉积物 μ 子成像试验](<../arXiv论文/2026-12-11/粗读/地下工程变形监测/Towards Non-Invasive Sediment Monitoring Using Muography- A Pilot Run at the Shanghai Outer Ring Tunnel-粗读.md>) · 地下工程变形监测。
+- [铁路隧道 μ 子断层成像](<../arXiv论文/2026-12-11/粗读/地下工程变形监测/The application of muon tomography to the imaging of railway tunnels-粗读.md>) · 地下工程变形监测。
+- [三维点云实时钢轨识别](<../arXiv论文/2026-12-11/粗读/轨道状态监测/Real-time Rail Recognition Based on 3D Point Clouds-粗读.md>) · 轨道状态监测。
+- [地下隧道多机器人 LiDAR SLAM](<../arXiv论文/2026-12-11/粗读/地下工程变形监测/Multi-robot LiDAR SLAM- a practical case study in underground tunnel environments-粗读.md>) · 地下工程变形监测。
+- [铁路交通引起的土体振动](<../arXiv论文/2026-12-11/粗读/轨道状态监测/Railway vibrations induced into the soil- experiments, modelling and isolation. - Vibrations induites dans les sols par le trafic ferroviaire - expérimentations, modélisations et isolation-粗读.md>) · 轨道状态监测。
+- [PySensors 稀疏布点工具](<../arXiv论文/2026-12-11/粗读/稀疏测点反演/PySensors- A Python Package for Sparse Sensor Placement-粗读.md>) · 稀疏测点反演。
+- [土木结构布点的组合优化](<../arXiv论文/2026-12-11/粗读/稀疏测点反演/Quantum-Based Combinatorial Optimization for Optimal Sensor Placement in Civil Structures-粗读.md>) · 稀疏测点反演。
+- [BIONIB 桥梁异常监测物联网](<../arXiv论文/2026-12-11/粗读/边缘结构预警/BIONIB- Blockchain-based IoT using Novelty Index in Bridge Health Monitoring-粗读.md>) · 边缘结构预警。
+- [基于平均压力数据的稀疏布点](<../arXiv论文/2026-12-11/粗读/稀疏测点反演/Optimization of Sparse Sensor Placement for Estimation of Wind Direction and Surface Pressure Distribution Using Time-Averaged Pressure-Sensitive Paint Data on Automobile Model-粗读.md>) · 稀疏测点反演。
+- [单图像无指定模型的畸变校正](<../arXiv论文/2026-12-11/粗读/相机变焦标定/Single-image camera calibration with model-free distortion correction-粗读.md>) · 相机变焦标定。
+- [事件相机的准直仪标定](<../arXiv论文/2026-12-11/粗读/相机变焦标定/Collimator-assisted high-precision calibration method for event cameras-粗读.md>) · 相机变焦标定。
+- [CameraTransform 透视校正工具](<../arXiv论文/2026-12-11/粗读/相机变焦标定/CameraTransform- a Scientific Python Package for Perspective Camera Corrections-粗读.md>) · 相机变焦标定。
+- [自适应变形校正真实滚动快门](<../arXiv论文/2026-12-11/粗读/相机振动补偿/Learning Adaptive Warping for Real-World Rolling Shutter Correction-粗读.md>) · 相机振动补偿。
+- [模糊与去模糊对跟踪的影响](<../arXiv论文/2026-12-11/粗读/图像质量评价/Effects of Blur and Deblurring to Visual Object Tracking-粗读.md>) · 图像质量评价。
+- [光场图像质量评价](<../arXiv论文/2026-12-11/粗读/图像质量评价/Light Field Image Quality Assessment With Auxiliary Learning Based on Depthwise and Anglewise Separable Convolutions-粗读.md>) · 图像质量评价。
+- [监控画面的人脸质量评价](<../arXiv论文/2026-12-11/粗读/图像质量评价/Surveillance Facial Image Quality Assessment- A Multi-dimensional Dataset and Lightweight Model-粗读.md>) · 图像质量评价。
+- [事件相机非接触振动分析](<../arXiv论文/2026-12-11/粗读/视觉位移测量/Non-Invasive Qualitative Vibration Analysis using Event Camera-粗读.md>) · 视觉位移测量。
+- [事件相机微小运动放大](<../arXiv论文/2026-12-11/粗读/视觉位移测量/Event-Based Motion Magnification-粗读.md>) · 视觉位移测量。
+- [湍流成像的质心法](<../arXiv论文/2026-12-11/粗读/大气湍流补偿/The Centroid Method for Imaging through Turbulence-粗读.md>) · 大气湍流补偿。
+- [低光子条件下的湍流成像](<../arXiv论文/2026-12-11/粗读/大气湍流补偿/Photon-starved imaging through turbulence at the diffraction limit-粗读.md>) · 大气湍流补偿。
+- [AT-DDPM 扩散式湍流恢复](<../arXiv论文/2026-12-11/粗读/大气湍流补偿/AT-DDPM- Restoring Faces degraded by Atmospheric Turbulence using Denoising Diffusion Probabilistic Models-粗读.md>) · 大气湍流补偿。
+- [可观测性与图着色布点](<../arXiv论文/2026-12-11/粗读/稀疏测点反演/Exploiting structural observability and graph colorability for optimal sensor placement in water distribution networks-粗读.md>) · 稀疏测点反演。
+- [土木结构振动损伤识别综述](<../arXiv论文/2026-12-11/粗读/结构状态评价/A Review of Vibration-Based Damage Detection in Civil Structures- From Traditional Methods to Machine Learning and Deep Learning Applications-粗读.md>) · 结构状态评价。
+- [HyperScout-H 飞行中标定](<../arXiv论文/2026-12-11/粗读/相机变焦标定/In-flight calibration of ESA Hera's HyperScout-H imager-粗读.md>) · 相机变焦标定。
+- [结构监测贝叶斯反演的可辨性](<../arXiv论文/2026-12-11/粗读/稀疏测点反演/Sensor Informativeness, Identifiability, and Uncertainty in Bayesian Inverse Problems for Structural Health Monitoring-粗读.md>) · 稀疏测点反演。
+- [相位运动放大与光流的隧道变形监测](<../arXiv论文/2026-12-11/粗读/地下工程变形监测/Deformation Monitoring of Tunnel using Phase-based Motion Magnification and Optical Flow-粗读.md>) · 地下工程变形监测。
+- [随机 SVD 加速桥梁模态识别](<../arXiv论文/2026-12-11/粗读/结构状态评价/Fast Stochastic Subspace Identification of Densely Instrumented Bridges Using Randomized SVD-粗读.md>) · 结构状态评价。
+- [振动监测的信息价值](<../arXiv论文/2026-12-11/粗读/结构状态评价/Value of information from vibration-based structural health monitoring extracted via Bayesian model updating-粗读.md>) · 结构状态评价。
+- [计算长曝光摄影](<../arXiv论文/2026-12-11/粗读/相机振动补偿/Computational Long Exposure Mobile Photography-粗读.md>) · 相机振动补偿。
+
+- [在役隧道衬砌土压力的贝叶斯反演](<../arXiv论文/2026-12-10/粗读/岩土参数反演/How to identify earth pressures on in-service tunnel linings- Insights from Bayesian inversion to address non-uniqueness-粗读.md>) · 岩土参数反演。
+- [地震信号与结构异常识别](<../arXiv论文/2026-12-10/粗读/结构异常检测/Intelligent Optimization and Machine Learning Algorithms for Structural Anomaly Detection using Seismic Signals-粗读.md>) · 结构异常检测。
+- [统计有限元的自感知结构数字孪生](<../arXiv论文/2026-12-10/粗读/结构状态评价/Digital twinning of self-sensing structures using the statistical finite element method-粗读.md>) · 结构状态评价。
+- [桥梁信息论非侵入损伤识别](<../arXiv论文/2026-12-10/粗读/结构异常检测/Information theoretical noninvasive damage detection in bridge structures-粗读.md>) · 结构异常检测。
+- [裁剪几何的稳定等几何分析](<../arXiv论文/2026-12-10/粗读/有限元与PINN/Stable Isogeometric Analysis of Trimmed Geometries-粗读.md>) · 有限元与PINN。
+- [主动焦距标定](<../arXiv论文/2026-12-10/粗读/相机变焦标定/A Simplified Active Calibration algorithm for Focal Length Estimation-粗读.md>) · 相机变焦标定。
+- [数字变焦与单目公制深度](<../arXiv论文/2026-12-10/粗读/相机变焦标定/Zoom In, Scale Out- Metric Depth Models Mistake Digital Zoom for Moving Closer-粗读.md>) · 相机变焦标定。
+- [手机相机的物宽与距离测量](<../arXiv论文/2026-12-10/粗读/相机变焦标定/Determination of the transverse width and distance of an object with a smartphone camera-粗读.md>) · 相机变焦标定。
+- [NeoARCADE 鲁棒距离标定](<../arXiv论文/2026-12-10/粗读/相机变焦标定/NeoARCADE- Robust Calibration for Distance Estimation to Support Assistive Drones for the Visually Impaired-粗读.md>) · 相机变焦标定。
+- [滚动快门相机与 IMU 连续时间标定](<../arXiv论文/2026-12-10/粗读/相机振动补偿/Continuous-Time Spatiotemporal Calibration of a Rolling Shutter Camera-IMU System-粗读.md>) · 相机振动补偿。
+- [Neural Global Shutter](<../arXiv论文/2026-12-10/粗读/相机振动补偿/Neural Global Shutter- Learn to Restore Video from a Rolling Shutter Camera with Global Reset Feature-粗读.md>) · 相机振动补偿。
+- [双滚动快门恢复全局快门](<../arXiv论文/2026-12-10/粗读/相机振动补偿/From two rolling shutters to one global shutter-粗读.md>) · 相机振动补偿。
+- [RnGCam 混合快门高速视频](<../arXiv论文/2026-12-10/粗读/相机振动补偿/RnGCam- High-speed video from rolling & global shutter measurements-粗读.md>) · 相机振动补偿。
+- [LECAT 湍流视频潜空间误差校正](<../arXiv论文/2026-12-10/粗读/大气湍流补偿/LECAT- Latent Error Correction for Atmospheric Turbulence Video Restoration-粗读.md>) · 大气湍流补偿。
+- [PMR 物理驱动多阶段动态恢复](<../arXiv论文/2026-12-10/粗读/大气湍流补偿/PMR- Physical Model-Driven Multi-Stage Restoration of Turbulent Dynamic Videos-粗读.md>) · 大气湍流补偿。
+- [离焦环状成像测湍流剖面](<../arXiv论文/2026-12-10/粗读/大气湍流补偿/Measurement of turbulence profile from defocused ring images-粗读.md>) · 大气湍流补偿。
+- [感知视频质量评估综述](<../arXiv论文/2026-12-10/粗读/图像质量评价/Perceptual Video Quality Assessment- A Survey-粗读.md>) · 图像质量评价。
+- [移动设备弱光增强与卸载](<../arXiv论文/2026-12-10/粗读/图像质量评价/Adaptive Offloading and Enhancement for Low-Light Video Analytics on Mobile Devices-粗读.md>) · 图像质量评价。
+- [PhySense 物理传感器布点](<../arXiv论文/2026-12-10/粗读/稀疏测点反演/PhySense- Sensor Placement Optimization for Accurate Physics Sensing-粗读.md>) · 稀疏测点反演。
+- [函数空间测量到全场的直接生成](<../arXiv论文/2026-12-10/粗读/稀疏测点反演/Sparse Reconstruction by Direct Measurement-to-Field Generation in Function Space-粗读.md>) · 稀疏测点反演。
+- [熵初始化的地球物理场选点](<../arXiv论文/2026-12-10/粗读/稀疏测点反演/Information Entropy Initialized Concrete Autoencoder for Optimal Sensor Placement and Reconstruction of Geophysical Fields-粗读.md>) · 稀疏测点反演。
+- [最小特征子空间投影选点](<../arXiv论文/2026-12-10/粗读/稀疏测点反演/Sensor placement by maximal projection on minimum eigenspace for linear inverse problems-粗读.md>) · 稀疏测点反演。
+- [降阶先验引导的生成式全场反演](<../arXiv论文/2026-12-10/粗读/稀疏测点反演/Dual guidance- ROM-informed field reconstruction with generative models-粗读.md>) · 稀疏测点反演。
+- [PF-DIC 相场数字图像相关](<../arXiv论文/2026-12-10/粗读/视觉位移测量/Phase-field digital image correlation for integrated displacement and damage measurements-粗读.md>) · 视觉位移测量。
+- [衍射光学结构振动监测](<../arXiv论文/2026-12-10/粗读/视觉位移测量/Structural Vibration Monitoring with Diffractive Optical Processors-粗读.md>) · 视觉位移测量。
+- [低成本自主无人机非接触振动识别](<../arXiv论文/2026-12-10/粗读/视觉位移测量/Non-Contact Vibration-Based Damage Detection of Civil Structures Using a Cost-Effective Autonomous UAV-粗读.md>) · 视觉位移测量。
+- [Deep DIC 位移与应变端到端量测](<../arXiv论文/2026-12-10/粗读/视觉位移测量/Deep DIC- Deep Learning-Based Digital Image Correlation for End-to-End Displacement and Strain Measurement-粗读.md>) · 视觉位移测量。
+- [SIFT 辅助二维 DIC 几何校正](<../arXiv论文/2026-12-10/粗读/视觉位移测量/SIFT-Aided Rectified 2D-DIC for Displacement and Strain Measurements in Asphalt Concrete Testing-粗读.md>) · 视觉位移测量。
+- [DIC 非局部应变度量](<../arXiv论文/2026-12-10/粗读/视觉位移测量/A Nonlocal Strain Measure for Digital Image Correlation-粗读.md>) · 视觉位移测量。
+- [DIC 位移到弹性参数识别](<../arXiv论文/2026-12-10/粗读/结构状态评价/Digital Image Correlation- From Displacement Measurement to Identification of Elastic Properties - A Review-粗读.md>) · 结构状态评价。
+
+- [钢支撑轴力伺服及试验](<../arXiv论文/2026-12-04/粗读/地下工程变形监测/Design and Testing for Steel Support Axial Force Servo System-粗读.md>) · 地下工程变形监测。
+- [非线性多边形单元平滑有限元](<../arXiv论文/2026-12-04/粗读/地下工程变形监测/Nonlinear Geotechnical Analysis Using a Polygonal Cell-Based Smoothed Finite Element Framework-粗读.md>) · 地下工程变形监测。
+- [多目标优化盾构掘进控制参数](<../arXiv论文/2026-12-04/粗读/地下工程变形监测/Intelligent Decision Method for Main Control Parameters of Tunnel Boring Machine based on Multi-Objective Optimization of Excavation Efficiency and Cost-粗读.md>) · 地下工程变形监测。
+- [面向地震地表位移的光流](<../arXiv论文/2026-12-04/粗读/地下工程变形监测/MicroFlow- Domain-Specific Optical Flow for Ground Deformation Estimation in Seismic Events-粗读.md>) · 地下工程变形监测。
+- [结合多时相 InSAR 与油井数据监测地表](<../arXiv论文/2026-12-04/粗读/地下工程变形监测/Monitoring surface deformation over oilfield using MT-InSAR and production well data-粗读.md>) · 地下工程变形监测。
+- [以符号学习分析边坡稳定](<../arXiv论文/2026-12-04/粗读/地下工程变形监测/Slope Stability Analysis with Geometric Semantic Genetic Programming-粗读.md>) · 地下工程变形监测。
+- [从雷达变形时空特征分析边坡失稳](<../arXiv论文/2026-12-04/粗读/地下工程变形监测/Spatiotemporal slope stability analytics for failure estimation (SSSAFE)- linking radar data to the fundamental dynamics of granular failure-粗读.md>) · 地下工程变形监测。
+- [以多相地质力学分析油田长期沉降和应力](<../arXiv论文/2026-12-04/粗读/地下工程变形监测/Stress state, subsidence, and faulting in the Wilmington Oil Field, California- a multiphase flow-geomechanics modeling assessment (1936-2020)-粗读.md>) · 地下工程变形监测。
+- [融合无人机和激光雷达测轨道几何](<../arXiv论文/2026-12-04/粗读/轨道状态监测/Non-Interrupting Rail Track Geometry Measurement System Using UAV and LiDAR-粗读.md>) · 轨道状态监测。
+- [从惯导恢复车体轨迹和姿态](<../arXiv论文/2026-12-04/粗读/轨道状态监测/Estimation of the trajectory and attitude of railway vehicles using inertial sensors with application to track geometry measurement-粗读.md>) · 轨道状态监测。
+- [辅助标注铁路设施影像](<../arXiv论文/2026-12-04/粗读/轨道状态监测/ARIDA - Active railway infrastructure dataset annotation using neural network predictions-粗读.md>) · 轨道状态监测。
+- [用桥梁多传感器时频特征识别局部不平顺](<../arXiv论文/2026-12-04/粗读/轨道状态监测/Local track irregularity identification based on multi-sensor time-frequency features of high-speed railway bridge accelerations-粗读.md>) · 轨道状态监测。
+- [分析移动荷载下动力积分步长敏感性](<../arXiv论文/2026-12-04/粗读/轨道状态监测/On Sensitivity of Time Step for Dynamic Analysis of Bridges under Moving Loads-粗读.md>) · 轨道状态监测。
+- [试验分析铁路轨道减振构件](<../arXiv论文/2026-12-04/粗读/轨道状态监测/Metamaterial-Inspired Bi-resonators Vibration Absorbers for Railway Tracks- Experimental Study of Flexural Wave Control-粗读.md>) · 轨道状态监测。
+- [比较检查车辆参数对间接桥梁识别的作用](<../arXiv论文/2026-12-04/粗读/轨道状态监测/Optimal Characteristics of Inspection Vehicle for Drive-by Bridge Inspection-粗读.md>) · 轨道状态监测。
+- [用贪心和深度学习选点](<../arXiv论文/2026-12-04/粗读/稀疏测点反演/Greedy Algorithms for Sparse Sensor Placement via Deep Learning-粗读.md>) · 稀疏测点反演。
+- [以行列式构造快速贪心选择](<../arXiv论文/2026-12-04/粗读/稀疏测点反演/Determinant-based Fast Greedy Sensor Selection Algorithm-粗读.md>) · 稀疏测点反演。
+- [用图约束流匹配优化选点](<../arXiv论文/2026-12-04/粗读/稀疏测点反演/Optimal Sensor Placement via Graph-constrained Flow Matching-粗读.md>) · 稀疏测点反演。
+- [同时估计动态参数和优化测点](<../arXiv论文/2026-12-04/粗读/稀疏测点反演/Joint Online Parameter Estimation and Optimal Sensor Placement for the Partially Observed Stochastic Advection-Diffusion Equation-粗读.md>) · 稀疏测点反演。
+- [用双时标优化联合估参与布点](<../arXiv论文/2026-12-04/粗读/稀疏测点反演/Two-Timescale Stochastic Gradient Descent in Continuous Time with Applications to Joint Online Parameter Estimation and Optimal Sensor Placement-粗读.md>) · 稀疏测点反演。
+- [以 Christoffel 函数指导扩散后验采样布点](<../arXiv论文/2026-12-04/粗读/稀疏测点反演/Christoffel-DPS- Optimal sensor placement in diffusion posterior sampling for arbitrary distributions-粗读.md>) · 稀疏测点反演。
+- [用状态空间模型重建时序物理场](<../arXiv论文/2026-12-04/粗读/稀疏测点反演/FR-Mamba- Time-Series Physical Field Reconstruction Based on State Space Model-粗读.md>) · 稀疏测点反演。
+- [深度感知模拟与解耦学习处理单帧湍流](<../arXiv论文/2026-12-04/粗读/大气湍流补偿/D-^2-Turb- Depth-Aware Simulation and Decoupled Learning for Single-Frame Atmospheric Turbulence Mitigation-粗读.md>) · 大气湍流补偿。
+- [用微分同胚模板配准稳定图像](<../arXiv论文/2026-12-04/粗读/大气湍流补偿/Diffeomorphic Template Registration for Atmospheric Turbulence Mitigation-粗读.md>) · 大气湍流补偿。
+- [以多分支机制应对湍流图像退化](<../arXiv论文/2026-12-04/粗读/大气湍流补偿/2nd Place Solutions for UG2+ Challenge 2022 -- D-^{3}-Net for Mitigating Atmospheric Turbulence from Images-粗读.md>) · 大气湍流补偿。
+- [建立单帧基准并设计物理启发模型](<../arXiv论文/2026-12-04/粗读/大气湍流补偿/Single Frame Atmospheric Turbulence Mitigation- A Benchmark Study and A New Physics-Inspired Transformer Model-粗读.md>) · 大气湍流补偿。
+- [利用事件光场进行高速湍流成像](<../arXiv论文/2026-12-04/粗读/大气湍流补偿/High-speed Imaging through Turbulence with Event-based Light Fields-粗读.md>) · 大气湍流补偿。
+- [处理滚动快门、未知焦距和径向畸变下的位姿](<../arXiv论文/2026-12-04/粗读/相机变焦标定/Minimal Rolling Shutter Absolute Pose with Unknown Focal Length and Radial Distortion-粗读.md>) · 相机变焦标定。
+- [弱光手持多帧摄影](<../arXiv论文/2026-12-04/粗读/远距离视觉鲁棒性/Handheld Mobile Photography in Very Low Light-粗读.md>) · 远距离视觉鲁棒性。
+- [用完全配准的暗光视频做恢复基准](<../arXiv论文/2026-12-04/粗读/远距离视觉鲁棒性/BVI-Lowlight- Fully Registered Benchmark Dataset for Low-Light Video Enhancement-粗读.md>) · 远距离视觉鲁棒性。
+- [用修正力学模型消除浅埋开挖位移奇异](<../arXiv论文/2026-12-05/粗读/地下工程变形监测/Reasonable mechanical model on shallow tunnel excavation to eliminate displacement singularity caused by unbalanced resultant-粗读.md>) · 地下工程变形监测。
+- [非圆断面浅埋隧道的复变位移解](<../arXiv论文/2026-12-05/粗读/地下工程变形监测/A new complex variable solution on noncircular shallow tunnelling with reasonable far-field displacement-粗读.md>) · 地下工程变形监测。
+- [依据钻进数据识别围岩等级](<../arXiv论文/2026-12-05/粗读/地下工程变形监测/A comparative study on machine learning approaches for rock mass classification using drilling data-粗读.md>) · 地下工程变形监测。
+- [从 InSAR 序列预测区域变形](<../arXiv论文/2026-12-05/粗读/地下工程变形监测/A Deep Learning Approach for Spatio-Temporal Forecasting of InSAR Ground Deformation in Eastern Ireland-粗读.md>) · 地下工程变形监测。
+- [将观测偏差纳入多干涉图的模型校准](<../arXiv论文/2026-12-05/粗读/地下工程变形监测/Calibration of imperfect geophysical models by multiple satellite interferograms with measurement bias-粗读.md>) · 地下工程变形监测。
+- [对空间随机土性场建立边坡稳定代理](<../arXiv论文/2026-12-05/粗读/地下工程变形监测/Slope stability predictions on spatially variable random fields using machine learning surrogate models-粗读.md>) · 地下工程变形监测。
+- [以露天矿案例验证数据驱动稳定性分析](<../arXiv论文/2026-12-05/粗读/地下工程变形监测/A validation of the use of data sciences for the study of slope stability in open pit mines-粗读.md>) · 地下工程变形监测。
+- [以地理空间模型预测液化风险与影响](<../arXiv论文/2026-12-05/粗读/地下工程变形监测/Geospatial AI for Liquefaction Hazard and Impact Forecasting- A Demonstrative Study in the U.S. Pacific Northwest-粗读.md>) · 地下工程变形监测。
+- [用轨道几何与里程计诊断 GNSS 虚拟应答器](<../arXiv论文/2026-12-05/粗读/轨道状态监测/Diagnostics of GNSS-based Virtual Balise in Railway Using Embedded Odometry and Track Geometry-粗读.md>) · 轨道状态监测。
+- [纳入外生条件预测轨道高低](<../arXiv论文/2026-12-05/粗读/轨道状态监测/Spatiotemporal forecasting of vertical track alignment with exogenous factors-粗读.md>) · 轨道状态监测。
+- [实测验证轨道几何约束下的车载定位](<../arXiv论文/2026-12-05/粗读/轨道状态监测/Train-borne Localization Exploiting Track-Geometry Constraints -- A Practical Evaluation-粗读.md>) · 轨道状态监测。
+- [用 LSTM 由列车振动估计桥梁杆件应变](<../arXiv论文/2026-12-05/粗读/轨道状态监测/Learning via Long Short-Term Memory (LSTM) network for predicting strains in Railway Bridge members under train induced vibration-粗读.md>) · 轨道状态监测。
+- [模拟铁路土钢组合桥地震响应](<../arXiv论文/2026-12-05/粗读/轨道状态监测/Numerical Seismic Analysis of Railway Soil-Steel Bridges-粗读.md>) · 轨道状态监测。
+- [用激光雷达和学习分析铁路振动引起的墙面小变形](<../arXiv论文/2026-12-05/粗读/轨道状态监测/Automated Detection and Analysis of Minor Deformations in Flat Walls Due to Railway Vibrations Using LiDAR and Machine Learning-粗读.md>) · 轨道状态监测。
+- [从随机交通下单个移动传感器识别桥梁模态](<../arXiv论文/2026-12-05/粗读/轨道状态监测/Bridge Modal Identification using Single Moving Sensor under Random Traffic Loading-粗读.md>) · 轨道状态监测。
+- [用热工实测设计稀疏传感器配置](<../arXiv论文/2026-12-05/粗读/稀疏测点反演/Data-driven optimization of sparse sensor placement in thermal hydraulic experiments-粗读.md>) · 稀疏测点反演。
+- [用压缩感知增强时空场恢复](<../arXiv论文/2026-12-05/粗读/稀疏测点反演/CS-SHRED- Enhancing SHRED for Robust Recovery of Spatiotemporal Dynamics-粗读.md>) · 稀疏测点反演。
+- [用数据驱动模型和退火优化高维观测位置](<../arXiv论文/2026-12-05/粗读/稀疏测点反演/Data-Driven Optimal Sensor Placement for High-Dimensional System Using Annealing Machine-粗读.md>) · 稀疏测点反演。
+- [用转移算子考虑不确定性并设计观测](<../arXiv论文/2026-12-05/粗读/稀疏测点反演/A Transfer Operator Methodology for Optimal Sensor Placement Accounting for Uncertainty-粗读.md>) · 稀疏测点反演。
+- [以物理机器学习联合设计测点和估计参数](<../arXiv论文/2026-12-05/粗读/稀疏测点反演/A Physics Informed Machine Learning Framework for Optimal Sensor Placement and Parameter Estimation-粗读.md>) · 稀疏测点反演。
+- [比较 Gappy POD、扩展 POD 和生成模型重构湍流场](<../arXiv论文/2026-12-05/粗读/稀疏测点反演/Multi-scale data reconstruction of turbulent rotating flows with Gappy POD, Extended POD and Generative Adversarial Networks-粗读.md>) · 稀疏测点反演。
+- [比较多种神经湍流补偿算法](<../arXiv论文/2026-12-05/粗读/大气湍流补偿/Evaluation of neural network algorithms for atmospheric turbulence mitigation-粗读.md>) · 大气湍流补偿。
+- [循环多尺度特征进行湍流恢复](<../arXiv论文/2026-12-05/粗读/大气湍流补偿/RMFAT- Recurrent Multi-scale Feature Atmospheric Turbulence Mitigator-粗读.md>) · 大气湍流补偿。
+- [总结公开湍流挑战的恢复做法](<../arXiv论文/2026-12-05/粗读/大气湍流补偿/1st Place Solutions for UG2+ Challenge 2022 ATMOSPHERIC TURBULENCE MITIGATION-粗读.md>) · 大气湍流补偿。
+- [对比静态与动态场景的非等晕重构](<../arXiv论文/2026-12-05/粗读/大气湍流补偿/Image Reconstruction of Static and Dynamic Scenes through Anisoplanatic Turbulence-粗读.md>) · 大气湍流补偿。
+- [用对抗学习解决多帧空间变化盲去卷积](<../arXiv论文/2026-12-05/粗读/大气湍流补偿/TurbuGAN- An Adversarial Learning Approach to Spatially-Varying Multiframe Blind Deconvolution with Applications to Imaging Through Turbulence-粗读.md>) · 大气湍流补偿。
+- [研究成像系统与孔径掩模联合设计](<../arXiv论文/2026-12-05/粗读/大气湍流补偿/Co-design approach to aperture masking for imaging through atmospheric turbulence-粗读.md>) · 大气湍流补偿。
+- [用辐射场联合恢复相机参数](<../arXiv论文/2026-12-05/粗读/相机变焦标定/Self-Calibrating Neural Radiance Fields-粗读.md>) · 相机变焦标定。
+- [评测多视角三维任意点跟踪](<../arXiv论文/2026-12-05/粗读/远距离视觉鲁棒性/TAPVid-MV- A Benchmark for Tracking Any Point in 3D Across Multiple Views-粗读.md>) · 远距离视觉鲁棒性。
+- [以亮度感知查找表加速暗光视频增强](<../arXiv论文/2026-12-05/粗读/远距离视觉鲁棒性/FastLLVE- Real-Time Low-Light Video Enhancement with Intensity-Aware Lookup Table-粗读.md>) · 远距离视觉鲁棒性。
+- [用 Sobolev 正则化全波形反演推断开挖前方地质](<../arXiv论文/2026-12-06/粗读/地下工程变形监测/Enhanced Geological Prediction for Tunnel Excavation Using Full Waveform Inversion Integrating Sobolev Space Regularization with a Quadratic Penalty Method-粗读.md>) · 地下工程变形监测。
+- [含裂隙接触的水力—力学耦合并行求解](<../arXiv论文/2026-12-06/粗读/地下工程变形监测/On the parallel solution of hydro-mechanical problems with fracture networks and contact conditions-粗读.md>) · 地下工程变形监测。
+- [按风险跟踪需求优化隧道开挖监测位置](<../arXiv论文/2026-12-06/粗读/地下工程变形监测/Optimal monitoring location for risk tracking of geotechnical systems- theory and application to tunneling excavation risks-粗读.md>) · 地下工程变形监测。
+- [跨场地多模态 InSAR 变形预测](<../arXiv论文/2026-12-06/粗读/地下工程变形监测/A multimodal Transformer for InSAR-based ground deformation forecasting with cross-site generalization across Europe-粗读.md>) · 地下工程变形监测。
+- [由微隧道施工数据序贯反演地层参数](<../arXiv论文/2026-12-06/粗读/地下工程变形监测/Geotechnical Property Characterization during Microtunneling- A Bayesian Sequential Inference Approach-粗读.md>) · 地下工程变形监测。
+- [用水力—力学模型分析边坡稳定](<../arXiv论文/2026-12-06/粗读/地下工程变形监测/Hydro-mechanical Model for Slope Stability Assessment- A polygonal stabilization-free discretization-粗读.md>) · 地下工程变形监测。
+- [物理一致的滑面参数化](<../arXiv论文/2026-12-06/粗读/地下工程变形监测/An efficient slope stability algorithm with physically consistent parametrisation of slip surfaces-粗读.md>) · 地下工程变形监测。
+- [对轨道多指标退化进行贝叶斯建模](<../arXiv论文/2026-12-06/粗读/轨道状态监测/Bayesian Multivariate Track Geometry Degradation Modelling and its use in Condition-Based Inspection-粗读.md>) · 轨道状态监测。
+- [融合视觉和惯导测轨道几何](<../arXiv论文/2026-12-06/粗读/轨道状态监测/A methodology for the measurement of track geometry based on computer vision and inertial sensors-粗读.md>) · 轨道状态监测。
+- [校验车载传感器和传统轨检结果](<../arXiv论文/2026-12-06/粗读/轨道状态监测/Evaluation of onboard sensors for track geometry monitoring against conventional track recording measurements-粗读.md>) · 轨道状态监测。
+- [对轨道车辆作路径约束状态估计](<../arXiv论文/2026-12-06/粗读/轨道状态监测/Path-Constrained State Estimation for Rail Vehicles-粗读.md>) · 轨道状态监测。
+- [以桥梁加速度作虚拟轮轴检测](<../arXiv论文/2026-12-06/粗读/轨道状态监测/Virtual Axle Detector based on Analysis of Bridge Acceleration Measurements by Fully Convolutional Network-粗读.md>) · 轨道状态监测。
+- [用贝叶斯代理快速预评估老化桥梁组合风险](<../arXiv论文/2026-12-06/粗读/轨道状态监测/Bayesian Surrogates for Risk-Aware Pre-Assessment of Aging Bridge Portfolios-粗读.md>) · 轨道状态监测。
+- [研究车载振动跨域损伤敏感特征](<../arXiv论文/2026-12-06/粗读/轨道状态监测/Damage-sensitive and domain-invariant feature extraction for vehicle-vibration-based bridge health monitoring-粗读.md>) · 轨道状态监测。
+- [用 PySensors 实现稀疏选点](<../arXiv论文/2026-12-06/粗读/稀疏测点反演/PySensors 2.0- A Python Package for Sparse Sensor Placement-粗读.md>) · 稀疏测点反演。
+- [用 A 最优与 ADMM 优化数据驱动布点](<../arXiv论文/2026-12-06/粗读/稀疏测点反演/Data-driven sparse sensor placement based on A-optimal design of experiment with ADMM-粗读.md>) · 稀疏测点反演。
+- [对软体结构进行可观测性驱动选点](<../arXiv论文/2026-12-06/粗读/稀疏测点反演/Observability-Informed Optimal Sensor Placement for Soft Robots-粗读.md>) · 稀疏测点反演。
+- [用最优选点降低奇异值分解代价](<../arXiv论文/2026-12-06/粗读/稀疏测点反演/Low-cost singular value decomposition with optimal sensor placement-粗读.md>) · 稀疏测点反演。
+- [考虑传感器位置误差的到达时间差布点](<../arXiv论文/2026-12-06/粗读/稀疏测点反演/Optimal Sensor Placement for TDOA-Based Source Localization with Sensor Location Errors-粗读.md>) · 稀疏测点反演。
+- [凸化贝叶斯互信息布点问题](<../arXiv论文/2026-12-06/粗读/稀疏测点反演/Exploiting Convexification for Bayesian Optimal Sensor Placement by Maximization of Mutual Information-粗读.md>) · 稀疏测点反演。
+- [概率流形模型重构非线性场](<../arXiv论文/2026-12-06/粗读/稀疏测点反演/Gappy probabilistic manifold decomposition for nonlinear field reconstruction-粗读.md>) · 稀疏测点反演。
+- [用高斯泼溅表示场景并补偿湍流](<../arXiv论文/2026-12-06/粗读/大气湍流补偿/GSTurb- Gaussian Splatting for Atmospheric Turbulence Mitigation-粗读.md>) · 大气湍流补偿。
+- [比较 GAN 与 Transformer 补偿](<../arXiv论文/2026-12-06/粗读/大气湍流补偿/Deep Learning for Atmospheric Turbulence Mitigation- A Comparison Between GANs and Transformers-粗读.md>) · 大气湍流补偿。
+- [用递归图像融合恢复有运动目标的序列](<../arXiv论文/2026-12-06/粗读/大气湍流补偿/Atmospheric turbulence mitigation for sequences with moving objects using recursive image fusion-粗读.md>) · 大气湍流补偿。
+- [比较湍流仿真方法对恢复的作用](<../arXiv论文/2026-12-06/粗读/大气湍流补偿/A comparison of different atmospheric turbulence simulation methods for image restoration-粗读.md>) · 大气湍流补偿。
+- [用物理驱动与随机细化恢复图像](<../arXiv论文/2026-12-06/粗读/大气湍流补偿/Physics-Driven Turbulence Image Restoration with Stochastic Refinement-粗读.md>) · 大气湍流补偿。
+- [考察焦距和姿态变化对参数的影响](<../arXiv论文/2026-12-06/粗读/相机变焦标定/Variation of Camera Parameters due to Common Physical Changes in Focal Length and Camera Pose-粗读.md>) · 相机变焦标定。
+- [将延迟约束纳入在线稳像](<../arXiv论文/2026-12-06/粗读/相机振动补偿/Minimum Latency Deep Online Video Stabilization-粗读.md>) · 相机振动补偿。
+- [借助空间上下文改善任意点跟踪](<../arXiv论文/2026-12-06/粗读/远距离视觉鲁棒性/Context-PIPs- Persistent Independent Particles Demands Spatial Context Features-粗读.md>) · 远距离视觉鲁棒性。
+- [联合处理真实弱光噪声与增强](<../arXiv论文/2026-12-06/粗读/远距离视觉鲁棒性/CERL- A Unified Optimization Framework for Light Enhancement with Realistic Noise-粗读.md>) · 远距离视觉鲁棒性。
+- [用弹塑性平滑有限元模拟岩土响应](<../arXiv论文/2026-12-07/粗读/地下工程变形监测/Elasto-plastic cell-based smoothed finite element method solving geotechnical problems-粗读.md>) · 地下工程变形监测。
+- [施工隧道中的视觉无人机巡检](<../arXiv论文/2026-12-07/粗读/地下工程变形监测/A vision-based autonomous UAV inspection framework for unknown tunnel construction sites with dynamic obstacles-粗读.md>) · 地下工程变形监测。
+- [用弹性地基梁分析瞬态地层变形影响](<../arXiv论文/2026-12-07/粗读/地下工程变形监测/Dynamic analysis of free-free Timoshenko beams on elastic foundation under transverse transient ground deformation-粗读.md>) · 地下工程变形监测。
+- [用学习检测 InSAR 火山形变](<../arXiv论文/2026-12-07/粗读/地下工程变形监测/Detecting Volcano Deformation in InSAR using Deep learning-粗读.md>) · 地下工程变形监测。
+- [用潜变量与双层贝叶斯框架反演微隧道地层](<../arXiv论文/2026-12-07/粗读/地下工程变形监测/Dual-Layer Bayesian Inverse Inference of Geotechnical Properties during Microtunneling- A Latent Variable Modeling Approach-粗读.md>) · 地下工程变形监测。
+- [用上限法研究非饱和边坡在地震与超载下的稳定](<../arXiv论文/2026-12-07/粗读/地下工程变形监测/Analysis of Unsaturated Slope Stability under Seismic and Surcharge Loading by Upper Bound Rigid Block Method-粗读.md>) · 地下工程变形监测。
+- [检验固定算例预算下响应均衡采样对代理误差的影响](<../arXiv论文/2026-12-07/粗读/地下工程变形监测/Response-balanced sampling relocates rather than improves accuracy in slope-stability surrogates under a fixed simulation budget-粗读.md>) · 地下工程变形监测。
+- [依托 Fourier 神经算子估计车辆响应与轨道几何](<../arXiv论文/2026-12-07/粗读/轨道状态监测/Estimation of railway vehicle response for track geometry evaluation using branch Fourier neural operator-粗读.md>) · 轨道状态监测。
+- [GNSS 中断时用轨道几何与 IMU 定位](<../arXiv论文/2026-12-07/粗读/轨道状态监测/Train Localization During GNSS Outages- A Minimalist Approach Using Track Geometry And IMU Sensor Data-粗读.md>) · 轨道状态监测。
+- [用能量判据分析轨道过渡段](<../arXiv论文/2026-12-07/粗读/轨道状态监测/Design of railway transition zones- a novel energy-based criterion-粗读.md>) · 轨道状态监测。
+- [生成紧凑轨道几何地图](<../arXiv论文/2026-12-07/粗读/轨道状态监测/Generating Compact Geometric Track-Maps for Train Positioning Applications-粗读.md>) · 轨道状态监测。
+- [用 KW51 数据研究桥梁损伤识别](<../arXiv论文/2026-12-07/粗读/轨道状态监测/Damage identification for bridges using machine learning- Development and application to KW51 bridge-粗读.md>) · 轨道状态监测。
+- [用 Transformer 预测轨道振动](<../arXiv论文/2026-12-07/粗读/轨道状态监测/Transformer Vibration Forecasting for Advancing Rail Safety and Maintenance 4.0-粗读.md>) · 轨道状态监测。
+- [以神经算子模拟与监测桥梁](<../arXiv论文/2026-12-07/粗读/轨道状态监测/Neural operator for structural simulation and bridge health monitoring-粗读.md>) · 轨道状态监测。
+- [以稀疏选点减小集合卡尔曼预测误差](<../arXiv论文/2026-12-07/粗读/稀疏测点反演/Sparse Sensor Placement for Reducing Forecast Errors in Ensemble Kalman Filtering-粗读.md>) · 稀疏测点反演。
+- [以张量模态分解指导储层观测布点](<../arXiv论文/2026-12-07/粗读/稀疏测点反演/Tensor-Based Modal Decomposition and Sparse Sensor Placement for the Brugge Field Simulation Model-粗读.md>) · 稀疏测点反演。
+- [组合异构观测定位源](<../arXiv论文/2026-12-07/粗读/稀疏测点反演/Optimal Sensor Placement Using Combinations of Hybrid Measurements for Source Localization-粗读.md>) · 稀疏测点反演。
+- [按目标量的可观测性布点](<../arXiv论文/2026-12-07/粗读/稀疏测点反演/Functional Observability, Structural Functional Observability and Optimal Sensor Placement-粗读.md>) · 稀疏测点反演。
+- [数字孪生与稀疏传感联合识别海工损伤](<../arXiv论文/2026-12-07/粗读/稀疏测点反演/Damage identification of offshore jacket platforms in a digital twin framework considering optimal sensor placement-粗读.md>) · 稀疏测点反演。
+- [弱约束变分同化中纳入模型误差选点](<../arXiv论文/2026-12-07/粗读/稀疏测点反演/Optimal sensor placement under model uncertainty in the weak-constraint 4D-Var framework-粗读.md>) · 稀疏测点反演。
+- [从少量空间观测重构物理场](<../arXiv论文/2026-12-07/粗读/稀疏测点反演/Deep Learning Improvements for Sparse Spatial Field Reconstruction-粗读.md>) · 稀疏测点反演。
+- [以联合蒸馏连接湍流恢复与目标检测](<../arXiv论文/2026-12-07/粗读/大气湍流补偿/JDATT- A Joint Distillation Framework for Atmospheric Turbulence Mitigation and Target Detection-粗读.md>) · 大气湍流补偿。
+- [重新审视湍流恢复中配准与融合的关系](<../arXiv论文/2026-12-07/粗读/大气湍流补偿/Rethinking Atmospheric Turbulence Mitigation-粗读.md>) · 大气湍流补偿。
+- [联合训练湍流补偿和目标检测](<../arXiv论文/2026-12-07/粗读/大气湍流补偿/DMAT- An End-to-End Framework for Joint Atmospheric Turbulence Mitigation and Object Detection-粗读.md>) · 大气湍流补偿。
+- [用域适应处理真实湍流影像](<../arXiv论文/2026-12-07/粗读/大气湍流补偿/Real-World Atmospheric Turbulence Correction via Domain Adaptation-粗读.md>) · 大气湍流补偿。
+- [以变形和模糊联合表述湍流成像](<../arXiv论文/2026-12-07/粗读/大气湍流补偿/Warp and blur model for imaging through turbulence-粗读.md>) · 大气湍流补偿。
+- [分析自动对焦镜头对标定的影响](<../arXiv论文/2026-12-07/粗读/相机变焦标定/The Influence of Autofocus Lenses in the Camera Calibration Process-粗读.md>) · 相机变焦标定。
+- [用自适应网格处理空间不一致的相机抖动](<../arXiv论文/2026-12-07/粗读/相机振动补偿/Adaptively Meshed Video Stabilization-粗读.md>) · 相机振动补偿。
+- [研究遮挡和快速运动下的姿态重连](<../arXiv论文/2026-12-07/粗读/远距离视觉鲁棒性/Robust 6-DoF Object Pose Tracking with Built-In Recovery under Occlusions and Rapid Object Motions-粗读.md>) · 远距离视觉鲁棒性。
+- [渐进式在 RAW 域联合增强与去噪](<../arXiv论文/2026-12-07/粗读/远距离视觉鲁棒性/Progressive Joint Low-light Enhancement and Noise Removal for Raw Images-粗读.md>) · 远距离视觉鲁棒性。
+
+- [铁路走廊稀疏 InSAR 补全](<../arXiv论文/2026-12-09/粗读/基础设施变形预警/Sparse InSAR Data 3D Inpainting for Ground Deformation Detection Along the Rail Corridor-粗读.md>) · 基础设施变形预警。
+- [建成环境 InSAR 地表变形检测](<../arXiv论文/2026-12-09/粗读/基础设施变形预警/Deep Learning Framework for Detecting Ground Deformation in the Built Environment using Satellite InSAR data-粗读.md>) · 基础设施变形预警。
+- [InSAR 时序毫米级变形提取](<../arXiv论文/2026-12-09/粗读/基础设施变形预警/Autonomous Extraction of Millimeter-scale Deformation in InSAR Time Series Using Deep Learning-粗读.md>) · 基础设施变形预警。
+- [InSAR 地表变形反演含水层参数](<../arXiv论文/2026-12-09/粗读/岩土参数反演/Bayesian Poroelastic Aquifer Characterization from InSAR Surface Deformation Data. Part I- Maximum A Posteriori Estimate-粗读.md>) · 岩土参数反演。
+- [KW51 铁路桥长期多变量轮廓监测](<../arXiv论文/2026-12-09/粗读/结构异常检测/Multivariate Long-term Profile Monitoring with Application to the KW51 Railway Bridge-粗读.md>) · 结构异常检测。
+- [双向 LSTM 车载振动监测](<../arXiv论文/2026-12-09/粗读/轨道状态监测/A Bidirectional Long Short Term Memory Approach for Infrastructure Health Monitoring Using On-board Vibration Response-粗读.md>) · 轨道状态监测。
+- [WaveletInception 车载振动监测](<../arXiv论文/2026-12-09/粗读/轨道状态监测/WaveletInception Networks for on-board Vibration-Based Infrastructure Health Monitoring-粗读.md>) · 轨道状态监测。
+- [带成本约束的贪心布点](<../arXiv论文/2026-12-09/粗读/稀疏测点反演/Greedy Sensor Placement with Cost Constraints-粗读.md>) · 稀疏测点反演。
+- [用机器学习选测点](<../arXiv论文/2026-12-09/粗读/稀疏测点反演/Optimal sensor placement using machine learning-粗读.md>) · 稀疏测点反演。
+- [在线联合估计焦距与相机转动](<../arXiv论文/2026-12-09/粗读/相机变焦标定/A Reliable Online Method for Joint Estimation of Focal Length and Camera Rotation-粗读.md>) · 相机变焦标定。
+- [傅里叶频域多帧去抖动模糊](<../arXiv论文/2026-12-09/粗读/相机振动补偿/Removing Camera Shake via Weighted Fourier Burst Accumulation-粗读.md>) · 相机振动补偿。
+- [LECalib 事件相机线特征标定](<../arXiv论文/2026-12-09/粗读/相机变焦标定/LECalib- Line-Based Event Camera Calibration-粗读.md>) · 相机变焦标定。
+- [DanceCam 短曝光湍流补偿](<../arXiv论文/2026-12-09/粗读/大气湍流补偿/DanceCam- atmospheric turbulence mitigation in wide-field astronomical images with short-exposure video streams-粗读.md>) · 大气湍流补偿。
+- [用倾斜相关统计建模非等晕湍流](<../arXiv论文/2026-12-09/粗读/大气湍流补偿/Application of Tilt Correlation Statistics to Anisoplanatic Optical Turbulence Modeling and Mitigation-粗读.md>) · 大气湍流补偿。
+- [复合恶劣天气视频恢复](<../arXiv论文/2026-12-09/粗读/远距离视觉鲁棒性/Removing Multiple Hybrid Adverse Weather in Video via a Unified Model-粗读.md>) · 远距离视觉鲁棒性。
+- [大气湍流计算成像](<../arXiv论文/2026-12-09/粗读/大气湍流补偿/Computational Imaging Through Atmospheric Turbulence-粗读.md>) · 大气湍流补偿。
+- [Light-VQA 暗光视频质量](<../arXiv论文/2026-12-09/粗读/图像质量评价/Light-VQA- A Multi-Dimensional Quality Assessment Model for Low-Light Video Enhancement-粗读.md>) · 图像质量评价。
+- [Light-VQA+ 曝光校正质量](<../arXiv论文/2026-12-09/粗读/图像质量评价/Light-VQA+- A Video Quality Assessment Model for Exposure Correction with Vision-Language Guidance-粗读.md>) · 图像质量评价。
+- [盲多模态低照度质量评价](<../arXiv论文/2026-12-09/粗读/图像质量评价/Blind Multimodal Quality Assessment of Low-light Images-粗读.md>) · 图像质量评价。
+- [DarkVision 低照度感知基准](<../arXiv论文/2026-12-09/粗读/远距离视觉鲁棒性/DarkVision- A Benchmark for Low-light Image-Video Perception-粗读.md>) · 远距离视觉鲁棒性。
+- [语义增强的低质量多目标跟踪](<../arXiv论文/2026-12-09/粗读/远距离视觉鲁棒性/VSE-MOT- Multi-Object Tracking in Low-Quality Video Scenes Guided by Visual Semantic Enhancement-粗读.md>) · 远距离视觉鲁棒性。
+- [压缩视频带状伪影评价](<../arXiv论文/2026-12-09/粗读/图像质量评价/Subjective and Objective Quality Assessment of Banding Artifacts on Compressed Videos-粗读.md>) · 图像质量评价。
+- [ChipQA 时空片段质量预测](<../arXiv论文/2026-12-09/粗读/图像质量评价/ChipQA- No-Reference Video Quality Prediction via Space-Time Chips-粗读.md>) · 图像质量评价。
+- [交互式局部照片增强](<../arXiv论文/2026-12-09/粗读/图像质量评价/Crowd-Powered Photo Enhancement Featuring an Active Learning Based Local Filter-粗读.md>) · 图像质量评价。
+- [混合数据集训练的自然视频质量评价](<../arXiv论文/2026-12-09/粗读/图像质量评价/Unified Quality Assessment of In-the-Wild Videos with Mixed Datasets Training-粗读.md>) · 图像质量评价。
+- [FOVQA 盲注视式视频质量](<../arXiv论文/2026-12-09/粗读/图像质量评价/FOVQA- Blind Foveated Video Quality Assessment-粗读.md>) · 图像质量评价。
+- [领域自适应故障诊断](<../arXiv论文/2026-12-09/粗读/结构异常检测/Calibrated Adaptive Teacher for Domain Adaptive Intelligent Fault Diagnosis-粗读.md>) · 结构异常检测。
+- [空间相关 Zernike 湍流模拟](<../arXiv论文/2026-12-09/粗读/大气湍流补偿/Simulating Anisoplanatic Turbulence by Sampling Inter-modal and Spatially Correlated Zernike Coefficients-粗读.md>) · 大气湍流补偿。
+- [相位多样性盲去卷积](<../arXiv论文/2026-12-09/粗读/大气湍流补偿/Anisoplanatic Blind Deconvolution using Phase Diversity-粗读.md>) · 大气湍流补偿。
+- [在线深度视频稳像](<../arXiv论文/2026-12-09/粗读/相机振动补偿/Deep Online Video Stabilization-粗读.md>) · 相机振动补偿。
+
+- [物理约束下的结构全场视觉位移](<../arXiv论文/2026-12-08/粗读/视觉位移测量/Displacement field calculation of large-scale structures using computer vision with physical constraints-粗读.md>) · 视觉位移测量。
+- [Surfside 事故视频特征跟踪](<../arXiv论文/2026-12-08/粗读/视觉位移测量/Investigation of condominium building collapse in Surfside, Florida- A video feature tracking approach-粗读.md>) · 视觉位移测量。
+- [物理约束 VAE 的桥梁损伤识别](<../arXiv论文/2026-12-08/粗读/结构状态评价/Uncertainty-aware damage identification in short-span bridges via physics-informed variational autoencoder-粗读.md>) · 结构状态评价。
+- [结构监测的混杂因素校正](<../arXiv论文/2026-12-08/粗读/结构异常检测/Confounder-adjusted Covariances of System Outputs and Applications to Structural Health Monitoring-粗读.md>) · 结构异常检测。
+- [测度空间的最优布点](<../arXiv论文/2026-12-08/粗读/稀疏测点反演/Towards optimal sensor placement for inverse problems in spaces of measures-粗读.md>) · 稀疏测点反演。
+- [PDE 逆问题多类型传感器布置](<../arXiv论文/2026-12-08/粗读/稀疏测点反演/Multi-type Sensor Placement for PDE-based Bayesian Inverse Problems-粗读.md>) · 稀疏测点反演。
+- [A 最优贝叶斯试验设计](<../arXiv论文/2026-12-08/粗读/稀疏测点反演/A-optimal design of experiments for infinite-dimensional Bayesian linear inverse problems with regularized -ell_0-sparsification-粗读.md>) · 稀疏测点反演。
+- [不可约不确定性下的最优试验设计](<../arXiv论文/2026-12-08/粗读/稀疏测点反演/Optimal experimental design under irreducible uncertainty for linear inverse problems governed by PDEs-粗读.md>) · 稀疏测点反演。
+- [光纤 DAS 微震检测](<../arXiv论文/2026-12-08/粗读/分布式光纤监测/Detection and characterization of microseismic events from fiber-optic DAS data using deep learning-粗读.md>) · 分布式光纤监测。
+- [端云特征压缩](<../arXiv论文/2026-12-08/粗读/边缘结构预警/Efficient Feature Compression for Edge-Cloud Systems-粗读.md>) · 边缘结构预警。
+- [TriINR 无监督湍流补偿](<../arXiv论文/2026-12-08/粗读/大气湍流补偿/TriINR- Unsupervised Atmospheric Turbulence Mitigation with Triple Implicit Neural Representations-粗读.md>) · 大气湍流补偿。
+- [事件辅助的高效湍流补偿](<../arXiv论文/2026-12-08/粗读/大气湍流补偿/High-Quality and Efficient Turbulence Mitigation with Events-粗读.md>) · 大气湍流补偿。
+- [TrifocalCalib 三焦点自标定](<../arXiv论文/2026-12-08/粗读/相机变焦标定/Tensor-Based Self-Calibration of Cameras via the TrifocalCalib Method-粗读.md>) · 相机变焦标定。
+- [已知像素形状的最少相机自标定](<../arXiv论文/2026-12-08/粗读/相机变焦标定/Autocalibration with the Minimum Number of Cameras with Known Pixel Shape-粗读.md>) · 相机变焦标定。
+- [DUT 视频稳像](<../arXiv论文/2026-12-08/粗读/相机振动补偿/DUT- Learning Video Stabilization by Simply Watching Unstable Videos-粗读.md>) · 相机振动补偿。
+- [局部全对对应点跟踪](<../arXiv论文/2026-12-08/粗读/视觉位移测量/Local All-Pair Correspondence for Point Tracking-粗读.md>) · 视觉位移测量。
+- [像素配准雾化数据与跨域去雾](<../arXiv论文/2026-12-08/粗读/远距离视觉鲁棒性/From Fog Chamber to Aircraft Window- Pixel-Registered Imaging and Synthetic Fine-Tuning Enable Cross-Domain Defogging-粗读.md>) · 远距离视觉鲁棒性。
+- [多模态 Retinex 低照度增强](<../arXiv论文/2026-12-08/粗读/图像质量评价/M2Retinexformer- Multi-Modal Retinexformer for Low-Light Image Enhancement-粗读.md>) · 图像质量评价。
+- [单阶段 Retinex Transformer](<../arXiv论文/2026-12-08/粗读/图像质量评价/Retinexformer- One-stage Retinex-based Transformer for Low-light Image Enhancement-粗读.md>) · 图像质量评价。
+- [轻量实时低照度增强](<../arXiv论文/2026-12-08/粗读/图像质量评价/UltraFast-LiNET- Light-weight multi-scale shift convolutional network for real-time low-light image enhancement-粗读.md>) · 图像质量评价。
+- [深度引导的保结构低照度增强](<../arXiv论文/2026-12-08/粗读/图像质量评价/Geometry-aware Depth-guided Representation Learning for Structure-preserving Low-light Image Enhancement-粗读.md>) · 图像质量评价。
+- [TOPIQ 语义到失真的质量评价](<../arXiv论文/2026-12-08/粗读/图像质量评价/TOPIQ- A Top-down Approach from Semantics to Distortions for Image Quality Assessment-粗读.md>) · 图像质量评价。
+- [质量感知显著性与分辨率无关评价](<../arXiv论文/2026-12-08/粗读/图像质量评价/Learning Where to Look and How to Judge- Resolution-agnostic Image Quality Assessment with Quality-aware Saliency-粗读.md>) · 图像质量评价。
+- [真实图像恢复的多尺度特征](<../arXiv论文/2026-12-08/粗读/图像质量评价/Learning Enriched Features for Real Image Restoration and Enhancement-粗读.md>) · 图像质量评价。
+- [Restormer 高分辨率图像恢复](<../arXiv论文/2026-12-08/粗读/图像质量评价/Restormer- Efficient Transformer for High-Resolution Image Restoration-粗读.md>) · 图像质量评价。
+- [Real-ESRGAN 盲超分辨率](<../arXiv论文/2026-12-08/粗读/图像质量评价/Real-ESRGAN- Training Real-World Blind Super-Resolution with Pure Synthetic Data-粗读.md>) · 图像质量评价。
+- [NAFNet 图像恢复基线](<../arXiv论文/2026-12-08/粗读/图像质量评价/Simple Baselines for Image Restoration-粗读.md>) · 图像质量评价。
+- [多阶段渐进图像恢复](<../arXiv论文/2026-12-08/粗读/图像质量评价/Multi-Stage Progressive Image Restoration-粗读.md>) · 图像质量评价。
+- [BasicVSR++ 视频对齐与传播](<../arXiv论文/2026-12-08/粗读/图像质量评价/BasicVSR++- Improving Video Super-Resolution with Enhanced Propagation and Alignment-粗读.md>) · 图像质量评价。
+- [BasicVSR 视频超分辨率基线](<../arXiv论文/2026-12-08/粗读/图像质量评价/BasicVSR- The Search for Essential Components in Video Super-Resolution and Beyond-粗读.md>) · 图像质量评价。
+
+- [Calibrating constitutive models with full-field data via physics informed neural networks](<../arXiv论文/2026-12-03/粗读/岩土参数反演/Calibrating constitutive models with full-field data via physics informed neural networks-粗读.md>) · 岩土参数反演。
+- [Physics-Informed Neural Networks for Material Model Calibration from Full-Field Displacement Data](<../arXiv论文/2026-12-03/粗读/岩土参数反演/Physics-Informed Neural Networks for Material Model Calibration from Full-Field Displacement Data-粗读.md>) · 岩土参数反演。
+- [Finite-PINN: A Physics-Informed Neural Network with Finite Geometric Encoding for Solid Mechanics](<../arXiv论文/2026-12-03/粗读/有限元与PINN/Finite-PINN- A Physics-Informed Neural Network with Finite Geometric Encoding for Solid Mechanics-粗读.md>) · 有限元与PINN。
+- [A deep learning framework for solution and discovery in solid mechanics](<../arXiv论文/2026-12-03/粗读/有限元与PINN/A deep learning framework for solution and discovery in solid mechanics-粗读.md>) · 有限元与PINN。
+- [Physics informed neural networks for continuum micromechanics](<../arXiv论文/2026-12-03/粗读/有限元与PINN/Physics informed neural networks for continuum micromechanics-粗读.md>) · 有限元与PINN。
+- [Reliable and efficient inverse analysis using physics-informed neural networks with normalized distance functions and adaptive weight tuning](<../arXiv论文/2026-12-03/粗读/岩土参数反演/Reliable and efficient inverse analysis using physics-informed neural networks with normalized distance functions and adaptive weight tuning-粗读.md>) · 岩土参数反演。
+- [Full-field stress computation from measured deformation fields: a hyperbolic formulation](<../arXiv论文/2026-12-03/粗读/结构状态评价/Full-field stress computation from measured deformation fields- a hyperbolic formulation-粗读.md>) · 结构状态评价。
+- [Physics-Informed Neural Networks for Multiphysics Data Assimilation with Application to Subsurface Transport](<../arXiv论文/2026-12-03/粗读/岩土参数反演/Physics-Informed Neural Networks for Multiphysics Data Assimilation with Application to Subsurface Transport-粗读.md>) · 岩土参数反演。
+- [Optimal Sensor Placement in Gaussian Processes via Column Subset Selection](<../arXiv论文/2026-12-03/粗读/稀疏测点反演/Optimal Sensor Placement in Gaussian Processes via Column Subset Selection-粗读.md>) · 稀疏测点反演。
+- [Performance of Linear Field Reconstruction Techniques with Noise and Uncertain Sensor Locations](<../arXiv论文/2026-12-03/粗读/稀疏测点反演/Performance of Linear Field Reconstruction Techniques with Noise and Uncertain Sensor Locations-粗读.md>) · 稀疏测点反演。
+- [Bayesian Spatial Field Reconstruction with Unknown Distortions in Sensor Networks](<../arXiv论文/2026-12-03/粗读/稀疏测点反演/Bayesian Spatial Field Reconstruction with Unknown Distortions in Sensor Networks-粗读.md>) · 稀疏测点反演。
+- [A Taylor Series Approach to Correct Localization Errors in Robotic Field Mapping using Gaussian Processes](<../arXiv论文/2026-12-03/粗读/稀疏测点反演/A Taylor Series Approach to Correct Localization Errors in Robotic Field Mapping using Gaussian Processes-粗读.md>) · 稀疏测点反演。
+- [State estimation with limited sensors -- A deep learning based approach](<../arXiv论文/2026-12-03/粗读/稀疏测点反演/State estimation with limited sensors -- A deep learning based approach-粗读.md>) · 稀疏测点反演。
+- [A unified Benchmark for Multi-Frame Image Restoration under Severe Refractive Warping](<../arXiv论文/2026-12-03/粗读/大气湍流补偿/A unified Benchmark for Multi-Frame Image Restoration under Severe Refractive Warping-粗读.md>) · 大气湍流补偿。
+- [Imaging through the Atmosphere using Turbulence Mitigation Transformer](<../arXiv论文/2026-12-03/粗读/大气湍流补偿/Imaging through the Atmosphere using Turbulence Mitigation Transformer-粗读.md>) · 大气湍流补偿。
+- [Binarized High-Efficiency RAW Video Restoration and Beyond](<../arXiv论文/2026-12-03/粗读/图像质量评价/Binarized High-Efficiency RAW Video Restoration and Beyond-粗读.md>) · 图像质量评价。
+- [DarkDeblur: Learning single-shot image deblurring in low-light condition](<../arXiv论文/2026-12-03/粗读/图像质量评价/DarkDeblur- Learning single-shot image deblurring in low-light condition-粗读.md>) · 图像质量评价。
+- [No Labels, No Look-Ahead: Unsupervised Online Video Stabilization with Classical Priors](<../arXiv论文/2026-12-03/粗读/相机振动补偿/No Labels, No Look-Ahead- Unsupervised Online Video Stabilization with Classical Priors-粗读.md>) · 相机振动补偿。
+- [Self-Supervised Linear Motion Deblurring](<../arXiv论文/2026-12-03/粗读/图像质量评价/Self-Supervised Linear Motion Deblurring-粗读.md>) · 图像质量评价。
+- [Tame a Wild Camera: In-the-Wild Monocular Camera Calibration](<../arXiv论文/2026-12-03/粗读/相机变焦标定/Tame a Wild Camera- In-the-Wild Monocular Camera Calibration-粗读.md>) · 相机变焦标定。
+- [Learning Efficient Meshflow and Optical Flow from Event Cameras](<../arXiv论文/2026-12-03/粗读/相机振动补偿/Learning Efficient Meshflow and Optical Flow from Event Cameras-粗读.md>) · 相机振动补偿。
+- [CoTracker3: Simpler and Better Point Tracking by Pseudo-Labelling Real Videos](<../arXiv论文/2026-12-03/粗读/视觉位移测量/CoTracker3- Simpler and Better Point Tracking by Pseudo-Labelling Real Videos-粗读.md>) · 视觉位移测量。
+- [BootsTAP: Bootstrapped Training for Tracking-Any-Point](<../arXiv论文/2026-12-03/粗读/视觉位移测量/BootsTAP- Bootstrapped Training for Tracking-Any-Point-粗读.md>) · 视觉位移测量。
+- [TAPNext++: What's Next for Tracking Any Point (TAP)?](<../arXiv论文/2026-12-03/粗读/视觉位移测量/TAPNext++- What's Next for Tracking Any Point (TAP)--粗读.md>) · 视觉位移测量。
+- [TAPNext: Tracking Any Point (TAP) as Next Token Prediction](<../arXiv论文/2026-12-03/粗读/视觉位移测量/TAPNext- Tracking Any Point (TAP) as Next Token Prediction-粗读.md>) · 视觉位移测量。
+- [Uncertainty-Aware Graph Neural Reconstruction of Urban Temperature Fields from Sparse Sensors under Deployment Constraints](<../arXiv论文/2026-12-03/粗读/稀疏测点反演/Uncertainty-Aware Graph Neural Reconstruction of Urban Temperature Fields from Sparse Sensors under Deployment Constraints-粗读.md>) · 稀疏测点反演。
+- [A physics-informed data-driven framework for modeling hyperelastic materials with progressive damage and failure](<../arXiv论文/2026-12-03/粗读/结构状态评价/A physics-informed data-driven framework for modeling hyperelastic materials with progressive damage and failure-粗读.md>) · 结构状态评价。
+- [Variational PINNs with tree-based integration and boundary element data in the modeling of multi-phase architected materials](<../arXiv论文/2026-12-03/粗读/有限元与PINN/Variational PINNs with tree-based integration and boundary element data in the modeling of multi-phase architected materials-粗读.md>) · 有限元与PINN。
+- [Event-guided Multi-patch Network with Self-supervision for Non-uniform Motion Deblurring](<../arXiv论文/2026-12-03/粗读/图像质量评价/Event-guided Multi-patch Network with Self-supervision for Non-uniform Motion Deblurring-粗读.md>) · 图像质量评价。
+- [Towards Low Light Enhancement with RAW Images](<../arXiv论文/2026-12-03/粗读/图像质量评价/Towards Low Light Enhancement with RAW Images-粗读.md>) · 图像质量评价。
+
+- [Subsurface schematisation from sparse CPT data using the tabular foundation model TabPFN](<../arXiv论文/2026-12-02/粗读/地下地层反演/Subsurface schematisation from sparse CPT data using the tabular foundation model TabPFN-粗读.md>) · 地下地层反演。
+- [Self-Tuning State Estimation for Adaptive Truss Structures Using Strain Gauges and Camera-Based Position Measurements](<../arXiv论文/2026-12-02/粗读/多传感器三维位移/Self-Tuning State Estimation for Adaptive Truss Structures Using Strain Gauges and Camera-Based Position Measurements-粗读.md>) · 多传感器三维位移。
+- [Data-Driven Sparse Sensor Placement for Reconstruction](<../arXiv论文/2026-12-02/粗读/稀疏测点反演/Data-Driven Sparse Sensor Placement for Reconstruction-粗读.md>) · 稀疏测点反演。
+- [Optimal Sensor and Actuator Selection using Balanced Model Reduction](<../arXiv论文/2026-12-02/粗读/稀疏测点反演/Optimal Sensor and Actuator Selection using Balanced Model Reduction-粗读.md>) · 稀疏测点反演。
+- [Data-driven sensor placement with shallow decoder networks](<../arXiv论文/2026-12-02/粗读/稀疏测点反演/Data-driven sensor placement with shallow decoder networks-粗读.md>) · 稀疏测点反演。
+- [Optimized Sampling for Multiscale Dynamics](<../arXiv论文/2026-12-02/粗读/稀疏测点反演/Optimized Sampling for Multiscale Dynamics-粗读.md>) · 稀疏测点反演。
+- [Nonlinear Model Reduction for Complex Systems using Sparse Optimal Sensor Locations from Learned Nonlinear Libraries](<../arXiv论文/2026-12-02/粗读/稀疏测点反演/Nonlinear Model Reduction for Complex Systems using Sparse Optimal Sensor Locations from Learned Nonlinear Libraries-粗读.md>) · 稀疏测点反演。
+- [Optimal sensor placement for reconstructing wind pressure field around buildings using compressed sensing](<../arXiv论文/2026-12-02/粗读/稀疏测点反演/Optimal sensor placement for reconstructing wind pressure field around buildings using compressed sensing-粗读.md>) · 稀疏测点反演。
+- [PTZ-Calib: Robust Pan-Tilt-Zoom Camera Calibration](<../arXiv论文/2026-12-02/粗读/相机变焦标定/PTZ-Calib- Robust Pan-Tilt-Zoom Camera Calibration-粗读.md>) · 相机变焦标定。
+- [GeoCalib: Learning Single-image Calibration with Geometric Optimization](<../arXiv论文/2026-12-02/粗读/相机变焦标定/GeoCalib- Learning Single-image Calibration with Geometric Optimization-粗读.md>) · 相机变焦标定。
+- [Perspective Fields for Single Image Camera Calibration](<../arXiv论文/2026-12-02/粗读/相机变焦标定/Perspective Fields for Single Image Camera Calibration-粗读.md>) · 相机变焦标定。
+- [Flexible Camera Calibration using a Collimator System](<../arXiv论文/2026-12-02/粗读/相机变焦标定/Flexible Camera Calibration using a Collimator System-粗读.md>) · 相机变焦标定。
+- [Deep Online Fused Video Stabilization](<../arXiv论文/2026-12-02/粗读/相机振动补偿/Deep Online Fused Video Stabilization-粗读.md>) · 相机振动补偿。
+- [GyroFlow: Gyroscope-Guided Unsupervised Optical Flow Learning](<../arXiv论文/2026-12-02/粗读/相机振动补偿/GyroFlow- Gyroscope-Guided Unsupervised Optical Flow Learning-粗读.md>) · 相机振动补偿。
+- [GyroFlow+: Gyroscope-Guided Unsupervised Deep Homography and Optical Flow Learning](<../arXiv论文/2026-12-02/粗读/相机振动补偿/GyroFlow+- Gyroscope-Guided Unsupervised Deep Homography and Optical Flow Learning-粗读.md>) · 相机振动补偿。
+- [RAFT: Recurrent All-Pairs Field Transforms for Optical Flow](<../arXiv论文/2026-12-02/粗读/视觉位移测量/RAFT- Recurrent All-Pairs Field Transforms for Optical Flow-粗读.md>) · 视觉位移测量。
+- [TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement](<../arXiv论文/2026-12-02/粗读/视觉位移测量/TAPIR- Tracking Any Point with per-frame Initialization and temporal Refinement-粗读.md>) · 视觉位移测量。
+- [TAP-Vid: A Benchmark for Tracking Any Point in a Video](<../arXiv论文/2026-12-02/粗读/视觉位移测量/TAP-Vid- A Benchmark for Tracking Any Point in a Video-粗读.md>) · 视觉位移测量。
+- [CoTracker: It is Better to Track Together](<../arXiv论文/2026-12-02/粗读/视觉位移测量/CoTracker- It is Better to Track Together-粗读.md>) · 视觉位移测量。
+- [MUSIQ: Multi-scale Image Quality Transformer](<../arXiv论文/2026-12-02/粗读/图像质量评价/MUSIQ- Multi-scale Image Quality Transformer-粗读.md>) · 图像质量评价。
+- [MANIQA: Multi-dimension Attention Network for No-Reference Image Quality Assessment](<../arXiv论文/2026-12-02/粗读/图像质量评价/MANIQA- Multi-dimension Attention Network for No-Reference Image Quality Assessment-粗读.md>) · 图像质量评价。
+- [FAST-VQA: Efficient End-to-end Video Quality Assessment with Fragment Sampling](<../arXiv论文/2026-12-02/粗读/图像质量评价/FAST-VQA- Efficient End-to-end Video Quality Assessment with Fragment Sampling-粗读.md>) · 图像质量评价。
+- [Exploring Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives](<../arXiv论文/2026-12-02/粗读/图像质量评价/Exploring Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives-粗读.md>) · 图像质量评价。
+- [Turb-Seg-Res: A Segment-then-Restore Pipeline for Dynamic Videos with Atmospheric Turbulence](<../arXiv论文/2026-12-02/粗读/大气湍流补偿/Turb-Seg-Res- A Segment-then-Restore Pipeline for Dynamic Videos with Atmospheric Turbulence-粗读.md>) · 大气湍流补偿。
+- [ReMATF: Recurrent Motion-Adaptive Multi-scale Turbulence Mitigation for Dynamic Scenes](<../arXiv论文/2026-12-02/粗读/大气湍流补偿/ReMATF- Recurrent Motion-Adaptive Multi-scale Turbulence Mitigation for Dynamic Scenes-粗读.md>) · 大气湍流补偿。
+- [Long-range Turbulence Mitigation: A Large-scale Dataset and A Coarse-to-fine Framework](<../arXiv论文/2026-12-02/粗读/大气湍流补偿/Long-range Turbulence Mitigation- A Large-scale Dataset and A Coarse-to-fine Framework-粗读.md>) · 大气湍流补偿。
+- [Continuous Exposure-Time Modeling for Realistic Atmospheric Turbulence Synthesis](<../arXiv论文/2026-12-02/粗读/大气湍流补偿/Continuous Exposure-Time Modeling for Realistic Atmospheric Turbulence Synthesis-粗读.md>) · 大气湍流补偿。
+- [DeTurb: Atmospheric Turbulence Mitigation with Deformable 3D Convolutions and 3D Swin Transformers](<../arXiv论文/2026-12-02/粗读/大气湍流补偿/DeTurb- Atmospheric Turbulence Mitigation with Deformable 3D Convolutions and 3D Swin Transformers-粗读.md>) · 大气湍流补偿。
+- [Open Turbulent Image Set (OTIS)](<../arXiv论文/2026-12-02/粗读/大气湍流补偿/Open Turbulent Image Set (OTIS)-粗读.md>) · 大气湍流补偿。
+- [Spatio-Temporal Turbulence Mitigation: A Translational Perspective](<../arXiv论文/2026-12-02/粗读/大气湍流补偿/Spatio-Temporal Turbulence Mitigation- A Translational Perspective-粗读.md>) · 大气湍流补偿。
+
+- [An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges（精读）](<../arXiv论文/2026-12-01/精读/An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring- Design and Validation on Three In-Service Bridges-精读.md>) · 5 星，边缘结构预警。
+- [Deep Learning based Virtual Point Tracking for Real-Time Target-less Dynamic Displacement Measurement in Railway Applications（精读）](<../arXiv论文/2026-12-01/精读/Deep Learning based Virtual Point Tracking for Real-Time Target-less Dynamic Displacement Measurement in Railway Applications-精读.md>) · 5 星，视觉位移测量。
+- [Exploring Scalable, Distributed Real-Time Anomaly Detection for Bridge Health Monitoring（精读）](<../arXiv论文/2026-12-01/精读/Exploring Scalable, Distributed Real-Time Anomaly Detection for Bridge Health Monitoring-精读.md>) · 4 星，边缘结构预警。
+- [Sensor Fusion for Track Geometry Monitoring: Integrating On-Board Condition Monitoring and Degradation Models via Kalman Filtering（精读）](<../arXiv论文/2026-12-01/精读/Sensor Fusion for Track Geometry Monitoring- Integrating On-Board Condition Monitoring and Degradation Models via Kalman Filtering-精读.md>) · 4 星，轨道状态监测。
+- [Structural Health Monitoring with Functional Data: Two Case Studies（精读）](<../arXiv论文/2026-12-01/精读/Structural Health Monitoring with Functional Data- Two Case Studies-精读.md>) · 5 星，结构异常检测。
+- [VFM-SDM: A vision foundation model-based framework for training-free, marker-free, and calibration-free structural displacement measurement（精读）](<../arXiv论文/2026-12-01/精读/VFM-SDM- A vision foundation model-based framework for training-free, marker-free, and calibration-free structural displacement measurement-精读.md>) · 5 星，视觉位移测量。
+- [Active learning with physics-informed neural networks for optimal sensor placement in deep tunneling through transversely isotropic elastic rocks（精读）](<../arXiv论文/2026-12-01/精读/Active learning with physics-informed neural networks for optimal sensor placement in deep tunneling through transversely isotropic elastic rocks-精读.md>) · 5 星，隧道变形监测。
+- [Augmented Reality-Based Smart Structural Health Monitoring System With Accurate 3D Model Alignment（精读）](<../arXiv论文/2026-12-01/精读/Augmented Reality-Based Smart Structural Health Monitoring System With Accurate 3D Model Alignment-精读.md>) · 5 星，结构监测数据融合。
+
+- [An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges](<../arXiv论文/2026-12-01/粗读/边缘结构预警/An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring- Design and Validation on Three In-Service Bridges-粗读.md>) · 边缘结构预警。
+- [Transformer-Based Indirect Structural Health Monitoring of Rail Infrastructure with Attention-Driven Detection and Localization of Transient Defects](<../arXiv论文/2026-12-01/粗读/轨道状态监测/Transformer-Based Indirect Structural Health Monitoring of Rail Infrastructure with Attention-Driven Detection and Localization of Transient Defects-粗读.md>) · 轨道状态监测。
+- [Deep Learning based Virtual Point Tracking for Real-Time Target-less Dynamic Displacement Measurement in Railway Applications](<../arXiv论文/2026-12-01/粗读/视觉位移测量/Deep Learning based Virtual Point Tracking for Real-Time Target-less Dynamic Displacement Measurement in Railway Applications-粗读.md>) · 视觉位移测量。
+- [Exploring Scalable, Distributed Real-Time Anomaly Detection for Bridge Health Monitoring](<../arXiv论文/2026-12-01/粗读/边缘结构预警/Exploring Scalable, Distributed Real-Time Anomaly Detection for Bridge Health Monitoring-粗读.md>) · 边缘结构预警。
+- [Sensor Fusion for Track Geometry Monitoring: Integrating On-Board Condition Monitoring and Degradation Models via Kalman Filtering](<../arXiv论文/2026-12-01/粗读/轨道状态监测/Sensor Fusion for Track Geometry Monitoring- Integrating On-Board Condition Monitoring and Degradation Models via Kalman Filtering-粗读.md>) · 轨道状态监测。
+- [Structural Health Monitoring with Functional Data: Two Case Studies](<../arXiv论文/2026-12-01/粗读/结构异常检测/Structural Health Monitoring with Functional Data- Two Case Studies-粗读.md>) · 结构异常检测。
+- [Deep Learning for Anomaly Detection in Railway Systems: A Structured Survey](<../arXiv论文/2026-12-01/粗读/轨道状态监测/Deep Learning for Anomaly Detection in Railway Systems- A Structured Survey-粗读.md>) · 轨道状态监测。
+- [VFM-SDM: A vision foundation model-based framework for training-free, marker-free, and calibration-free structural displacement measurement](<../arXiv论文/2026-12-01/粗读/视觉位移测量/VFM-SDM- A vision foundation model-based framework for training-free, marker-free, and calibration-free structural displacement measurement-粗读.md>) · 视觉位移测量。
+- [Tracking and classifying objects with DAS data along railway](<../arXiv论文/2026-12-01/粗读/分布式光纤监测/Tracking and classifying objects with DAS data along railway-粗读.md>) · 分布式光纤监测。
+- [Vibration-Based Bridge Health Monitoring using Telecommunication Cables](<../arXiv论文/2026-12-01/粗读/分布式光纤监测/Vibration-Based Bridge Health Monitoring using Telecommunication Cables-粗读.md>) · 分布式光纤监测。
+- [Active learning with physics-informed neural networks for optimal sensor placement in deep tunneling through transversely isotropic elastic rocks](<../arXiv论文/2026-12-01/粗读/隧道变形监测/Active learning with physics-informed neural networks for optimal sensor placement in deep tunneling through transversely isotropic elastic rocks-粗读.md>) · 隧道变形监测。
+- [Proof of Concept of Wireless TERS Monitoring](<../arXiv论文/2026-12-01/粗读/地下工程变形监测/Proof of Concept of Wireless TERS Monitoring-粗读.md>) · 地下工程变形监测。
+- [Dense 3D Displacement Estimation for Landslide Monitoring via Fusion of TLS Point Clouds and Embedded RGB Images](<../arXiv论文/2026-12-01/粗读/多传感器三维位移/Dense 3D Displacement Estimation for Landslide Monitoring via Fusion of TLS Point Clouds and Embedded RGB Images-粗读.md>) · 多传感器三维位移。
+- [Augmented Reality-Based Smart Structural Health Monitoring System With Accurate 3D Model Alignment](<../arXiv论文/2026-12-01/粗读/结构监测数据融合/Augmented Reality-Based Smart Structural Health Monitoring System With Accurate 3D Model Alignment-粗读.md>) · 结构监测数据融合。
+- [Probabilistic framework for infrastructure deformation anomaly warning using InSAR observations](<../arXiv论文/2026-12-01/粗读/基础设施变形预警/Probabilistic framework for infrastructure deformation anomaly warning using InSAR observations-粗读.md>) · 基础设施变形预警。
+- [Domain Adaptation in Structural Health Monitoring of Civil Infrastructure: A Systematic Review](<../arXiv论文/2026-12-01/粗读/结构监测迁移学习/Domain Adaptation in Structural Health Monitoring of Civil Infrastructure- A Systematic Review-粗读.md>) · 结构监测迁移学习。
+- [Bridging Simulation and Experiment: A Self-Supervised Domain Adaptation Framework for Concrete Damage Classification](<../arXiv论文/2026-12-01/粗读/结构损伤状态评价/Bridging Simulation and Experiment- A Self-Supervised Domain Adaptation Framework for Concrete Damage Classification-粗读.md>) · 结构损伤状态评价。
+- [Transformer self-attention encoder-decoder with multimodal deep learning for response time series forecasting and digital twin support in wind structural health monitoring](<../arXiv论文/2026-12-01/粗读/结构响应预测/Transformer self-attention encoder-decoder with multimodal deep learning for response time series forecasting and digital twin support in wind structural health monitoring-粗读.md>) · 结构响应预测。
+- [Active transfer learning for structural health monitoring](<../arXiv论文/2026-12-01/粗读/结构监测迁移学习/Active transfer learning for structural health monitoring-粗读.md>) · 结构监测迁移学习。
+- [Deep Generative Models in Condition and Structural Health Monitoring: Opportunities, Limitations and Future Outlook](<../arXiv论文/2026-12-01/粗读/结构状态评价/Deep Generative Models in Condition and Structural Health Monitoring- Opportunities, Limitations and Future Outlook-粗读.md>) · 结构状态评价。
+
+- [Automatic Classification and Segmentation of Tunnel Cracks Based on Deep Learning and Visual Explanations](<../arXiv论文/2026-12-01/粗读/隧道病害检测/Automatic Classification and Segmentation of Tunnel Cracks Based on Deep Learning and Visual Explanations-粗读.md>) · 衬砌裂缝图像的高效识别。
+- [Railway Artificial Intelligence Learning Benchmark (RAIL-BENCH) - A Benchmark Suite for Perception in the Railway Domain](<../arXiv论文/2026-12-01/粗读/铁路视觉感知/Railway Artificial Intelligence Learning Benchmark (RAIL-BENCH) - A Benchmark Suite for Perception in the Railway Domain-粗读.md>) · 真实铁路场景需要可复现的感知基准。
+- [Thermo-Hydro-Mechanical Modeling of a TBM Tunnel in Opalinus Clay - Thermal Coupling Effects on Long-term Lining Pressures and Excavation Damage Zone Development](<../arXiv论文/2026-12-01/粗读/隧道衬砌监测/Thermo-Hydro-Mechanical Modeling of a TBM Tunnel in Opalinus Clay - Thermal Coupling Effects on Long-term Lining Pressures and Excavation Damage Zone Development-粗读.md>) · 解释泥页岩中 TBM 隧道的长期荷载及开挖损伤区。
+- [Avalanches of choice - how stranger-to-stranger interactions shape crowd dynamics](<../arXiv论文/2026-12-01/粗读/铁路客站人群监测/Avalanches of choice - how stranger-to-stranger interactions shape crowd dynamics-粗读.md>) · 估计真实车站分岔处陌生人间的短程选择依赖。
+- [METcross - A framework for short-term forecasting of cross-city metro passenger flow](<../arXiv论文/2026-12-01/粗读/铁路客流预测/METcross - A framework for short-term forecasting of cross-city metro passenger flow-粗读.md>) · 跨城市迁移短时地铁车站客流预测。
+
+- [复杂环境下的隧道多病害分割（MDS）](<../arXiv论文/2026-11-30/粗读/隧道病害检测/Morphology-Decoupled Segmentation for Multiple Tunnel Defects Under Complex Environments-粗读.md>) · 2026-11-30 arXiv 粗读归档。
+- [隧道病害检测公开数据集（TTD）](<../arXiv论文/2026-11-30/粗读/隧道病害检测/TACK Tunnel Data (TTD) – A Benchmark Dataset for Deep Learning-Based Defect Detection in Tunnels-粗读.md>) · 2026-11-30 arXiv 粗读归档。
+- [隧道管片三维点云自适应分割（R4Tun）](<../arXiv论文/2026-11-30/粗读/隧道点云分割/R4Tun – LLM-guided adaptive segmental tunnel lining segmentation in point clouds-粗读.md>) · 2026-11-30 arXiv 粗读归档。
+- [融合仿真与监测数据的隧道地表沉降预测（DeepONet）](<../arXiv论文/2026-11-30/粗读/施工沉降预测/A multi-fidelity deep operator network (DeepONet) for fusing simulation and monitoring data – Application to real-time settlement prediction during tunnel construction-粗读.md>) · 2026-11-30 arXiv 粗读归档。
+- [运营扰动下的城市轨道交通分层客流预测](<../arXiv论文/2026-11-30/粗读/铁路客流预测/Hierarchical Forecast Reconciliation for Urban Rail Transit Demand Prediction under Operational Disruptions-粗读.md>) · 2026-11-30 arXiv 粗读归档。
+
+## 概念
+
+## 专题
+
+- [论文粗读方法](topics/论文粗读方法.md) · 快速扫描，判断相关性并决定下一步。
+- [本机常用路径](topics/本机常用路径.md) · 查找 Zotero 文献、坚果云同步、ChatGPT 本地保存和 Obsidian 库目录。
+- [博士课题：可见光监测与邻近营业线预警](topics/博士课题-可见光监测与邻近营业线预警.md) · 相机可见范围、埋入段反演、仪器融合与线路风险传递。
+
+## 模板
+
+- [论文精读模板](../templates/论文精读模板.md) · 记录研究问题、证据、测量精度和复用思路。
+
+- [论文粗读模板](../templates/论文粗读模板.md) · 快速判断论文的相关性和精读价值。
+
+[维护日志](log.md)
+
+## 优先阅读
+
+- [优先阅读](<../arXiv论文/优先阅读.md>) · 12 月 13 日和 14 日推荐论文的阅读理由、粗读、精读及 Zotero PDF。
